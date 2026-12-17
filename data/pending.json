@@ -1,6 +1,577 @@
 {
   "last_sent": "2026-12-17T18:39:54+07:00",
-  "items": [],
+  "items": [
+    {
+      "title": "Việt Nam sắp đón không khí lạnh rất mạnh, Hà Nội còn 9 độ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0ZhdFBjejRvMTd1blRVZjMwVUxoQll6VUhiUE42UDNNVXhDYVc4NUpTdjk2em4tYkRuX3R3RWxDUE5hMFVjd1VicVkwMUpYZFdFVHd0emNreHFRdE9PMFNKcnlfT0poNkI2UndsNmRSOVZ0MGVMaXF6S3h2cUh3UVY3QmpDenVWZl93dUpSU2hDSjVISEtv?oc=5",
+      "summary": "Việt Nam sắp đón không khí lạnh rất mạnh, Hà Nội còn 9 độ Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-17T10:51:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Lý do Chủ tịch Triều Tiên Kim Jong-un liên tục xuất hiện công khai",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGp4N1k4X3RyR0M3ZzRLc1NkTVlXaTM3cTBDNDQyRHZTd0pBbXM1a2kyRzU3QjB6U2ZsVndnSjFOcHhya3drOC1haFQybVlMX2IzVTBnUlpuWm1aSFpPZndwN0FJZmp5a1JlUVVrRmJ4OEZidWFiVmp3MlVYa0NRQTNSM2ZzWEpGZlNXQXRKWEZIWjR0V1VEY1FlTHltOC16RWUwbg?oc=5",
+      "summary": "Lý do Chủ tịch Triều Tiên Kim Jong-un liên tục xuất hiện công khai Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-17T11:00:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Sau khi 'xóa sổ' sân vận động 28.000 chỗ ngồi, khu đất vàng giảm giá gần 2.000 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVDl3elZVdGVKNWRRei03S2gxd3VxTkc0SDdiaV9BOGRsYXBSYXJubV9MQk1qV2tQSVdxcF9lakNEQjBaM2QtamFIMWpBeWNRMjBNWFI4alhrOEFTd0lMcWJaMlA0MndVR3NnZFNDanpya3JVU0Jta0MwcWtIYzhXQURTRXhsUjZtSTYtWXVfRkg0bmF4MFNDek9rMUQ0YUhEZHhpM2RKWmdEc3R4WkREZmhnT0xVWTZaV3dv?oc=5",
+      "summary": "Sau khi 'xóa sổ' sân vận động 28.000 chỗ ngồi, khu đất vàng giảm giá gần 2.000 tỷ đồng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-17T13:05:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Bị dụ dỗ ký hợp đồng đầu tư tiền tỷ vào Công ty Nhật Nam khi đã say trong tiệc rượu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXlST3JFdll3UFJCTHAyTTd1bFVUS0hyV3lnOHo2emtwWGpLOWY4YjBTQnZRU3dhdG1QSU1wczZfUXNDNHUzdTFyek83d1JaT1BDQjJiUEFET1RkWHVfS2lDdkZ4aGlwRnhqNmdvR0p0MGFrbkg4clJETnR3RWJ5XzdHMkZKS0ZOM0pEM2duekNLZ3NHd1NOeU5XTUFqWm9FYnlMZGwxU2F5QkhiMWYwc0haYUxKYl9IQWt3?oc=5",
+      "summary": "Bị dụ dỗ ký hợp đồng đầu tư tiền tỷ vào Công ty Nhật Nam khi đã say trong tiệc rượu Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-17T10:24:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Cảng Đà Nẵng (CDN) đầu tư dự án 12.800 tỷ đồng tại Liên Chiểu",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFZFNWdpQm4xVDR3U20zZ1VLSThNWW5lbnIxOGhlNXdHczh2TUdpekVfak5RLUFlZmhxb0hpMlkzZGcxMUs4T1puYXhWOXhoQm8tYllTazZBR0d6T3hhdnBTVXdHUnB0YlktX2x6Z0lzWW1fc3N0TTdMcm9meFA3UVVmdzFMejB4cnM5bVVLWnFaSGZQb3d3X3E3QQ?oc=5",
+      "summary": "Cảng Đà Nẵng (CDN) đầu tư dự án 12.800 tỷ đồng tại Liên Chiểu Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-17T07:40:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:17:21",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:27:31",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T17:15:05",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Nike is set to report earnings after the bell. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T17:00:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:18:27",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:47:40",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "How to protect your money and data from AI threats — and prepare for outages",
+      "url": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+      "summary": "Cybersecurity experts say a few simple steps can help protect your money if hackers strike. Start by securing your accounts and keeping some cash on hand.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:26:22",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+      "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+      "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T16:04:38",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T17:08:07",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "summary": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T15:08:21",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+      "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
+      "summary": "While Chipotle is getting rid of nonstick grill liners, there's no guarantee other chains that use them will follow suit.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T14:46:22",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T17:44:46",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T15:09:51",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T14:30:01",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T13:51:23",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "HD Securities đạt vốn hóa gần 47.400 tỷ đồng sau đợt IPO",
+      "url": "https://vnexpress.net/hd-securities-dat-von-hoa-gan-47-400-ty-dong-sau-dot-ipo-5157385.html",
+      "summary": "HD Securities phân phối thành công gần 121,8 triệu cổ phiếu, huy động hơn 4.737 tỷ đồng, với khối lượng đăng ký mua hợp lệ cao gấp 3,39 lần lượng chào bán.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T14:20:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "\"Cá mập\" ngoại quy mô 22.000 tỷ đồng vừa bán sạch cổ phiếu FPT, hé lộ lý do đầy bất ngờ",
+      "url": "https://cafef.vn/ca-map-ngoai-quy-mo-22000-ty-dong-vua-ban-sach-co-phieu-fpt-he-lo-ly-do-day-bat-ngo-188261217221037677.chn",
+      "summary": "Từng là một trong những khoản đầu tư lớn nhất trong danh mục của PYN Elite Fund, cổ phiếu FPT đã được quỹ ngoại bán toàn bộ để chuyển vốn sang những cơ hội đầu tư khác.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T17:05:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Đại gia dầu khí Việt Nam đứng trước “núi việc” 10 tỷ USD, từ siêu dự án Lô B – Ô Môn đến mỏ dầu khổng lồ tại Qatar, doanh thu dự báo vượt 70.000 tỷ đồng",
+      "url": "https://cafef.vn/dai-gia-dau-khi-viet-nam-dung-truoc-nui-viec-10-ty-usd-tu-sieu-du-an-lo-b-o-mon-den-mo-dau-khong-lo-tai-qatar-doanh-thu-du-bao-vuot-70000-ty-dong-188261217225059477.chn",
+      "summary": "Công ty chứng khoán đã nâng 38% dự báo giá trị backlog mảng cơ khí và xây dựng giai đoạn 2026-2030 lên 9,7 tỷ USD.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T17:03:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Ngành logistics đứng trước \"cánh cửa\" mới, CTCK hé lộ loạt doanh nghiệp tiềm năng trong năm 2027",
+      "url": "https://cafef.vn/nganh-logistics-dung-truoc-canh-cua-moi-ctck-he-lo-loat-doanh-nghiep-tiem-nang-trong-nam-2027-188261217220904865.chn",
+      "summary": "Cảng biển, chuyển phát và hàng không được SHS Research kỳ vọng tiếp tục tăng trưởng trong năm 2027, song triển vọng lợi nhuận giữa các doanh nghiệp có sự phân hóa.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T17:03:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Đúng 10 ngày nữa, chứng khoán Việt Nam sẽ có một thay đổi lớn",
+      "url": "https://cafef.vn/dung-10-ngay-nua-chung-khoan-viet-nam-se-co-mot-thay-doi-lon-188261217222654901.chn",
+      "summary": "Đối với nhà đầu tư, HOSE khuyến nghị theo dõi kết quả phân loại định kỳ và các thông tin điều chỉnh bất thường được công bố trên website của Sở.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T17:02:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Ông Petri Deryng kể chuyện vay tiền ngân hàng đầu tư chứng khoán Việt Nam",
+      "url": "https://cafef.vn/ong-petri-deryng-ke-chuyen-vay-tien-ngan-hang-dau-tu-chung-khoan-viet-nam-188261217220925854.chn",
+      "summary": "Từng hai lần sử dụng đòn bẩy để đầu tư thêm vào chính quỹ do mình quản lý và đều thu được lợi nhuận khi khoản vay đáo hạn, ông Petri Deryng hiện đang ghi nhận khoản lỗ 16% trong lần đầu tư bổ sung gần nhất.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T17:02:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "VN-Index mất mốc 1.650 điểm, cổ phiếu ngân hàng chịu áp lực",
+      "url": "https://cafef.vn/vn-index-mat-moc-1650-diem-co-phieu-ngan-hang-chiu-ap-luc-188261217191402521.chn",
+      "summary": "VN-Index giảm gần 9 điểm trong phiên giao dịch hôm nay (17/12), lùi xuống dưới mốc 1.650 điểm. Áp lực bán tập trung ở nhóm cổ phiếu ngân hàng vốn hóa lớn.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T12:13:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Tổng thống Mỹ Trump phủ quyết dự luật về hồ sơ Epstein vào phút chót",
+      "url": "https://cafef.vn/tong-thong-my-trump-phu-quyet-du-luat-ve-ho-so-epstein-vao-phut-chot-188261217194447061.chn",
+      "summary": "Tổng thống Mỹ Donald Trump phủ quyết dự luật yêu cầu công bố thêm tài liệu liên quan đến tỷ phú ấu dâm Jeffrey Epstein, làm dấy lên khả năng xảy ra bất đồng giữa Nhà Trắng và Quốc hội.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T16:32:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "CEO người Trung Quốc tiết lộ công thức \"thần kỳ\" khiến hơn 1,1 tỷ người mê mẩn phim ngắn do AI sản xuất",
+      "url": "https://cafef.vn/ceo-nguoi-trung-quoc-tiet-lo-cong-thuc-than-ky-khien-hon-11-ty-nguoi-me-man-phim-ngan-do-ai-san-xuat-188261217220824032.chn",
+      "summary": "Từ một trào lưu giải trí màn hình dọc từng bị xem là \"mì ăn liền\", phim ngắn đang được tái định hình bằng trí tuệ nhân tạo để trở thành cỗ máy tăng trưởng nội dung xuyên biên giới.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T16:14:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Người phụ nữ bị bắt quả tang cạy nắp cống giữa đêm, vớt lên thứ khiến dư luận phẫn nộ",
+      "url": "https://cafef.vn/nguoi-phu-nu-bi-bat-qua-tang-cay-nap-cong-giua-dem-vot-len-thu-khien-du-luan-phan-no-188261217220545962.chn",
+      "summary": "Một người phụ nữ ở Trung Quốc bị phát hiện lén cạy nắp hố thu gom dưới lòng đường giữa đêm.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T15:42:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Nổ tàu chở vũ khí gần Odesa, Nga đánh vào tuyến tiếp tế của Ukraine - Ông Putin ra chỉ thị cho Bộ Quốc phòng",
+      "url": "https://cafef.vn/no-tau-cho-vu-khi-gan-odesa-nga-danh-vao-tuyen-tiep-te-cua-ukraine-ong-putin-ra-chi-thi-cho-bo-quoc-phong-188261217220449479.chn",
+      "summary": "Tin tức đang đổ dồn về Zaporizhzhia sau khi hàng chục nhóm đặc nhiệm Nga đột kích thành phố. Odesa cũng ghi nhận những diễn biến nóng không kém.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T15:22:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Những chiếc xe ba bánh màu hồng rực rỡ giúp phụ nữ Ấn Độ đổi đời",
+      "url": "https://cafef.vn/nhung-chiec-xe-ba-banh-mau-hong-ruc-ro-giup-phu-nu-an-do-doi-doi-188261217200112874.chn",
+      "summary": "Những chiếc xe xanh - vàng - xám - hồng xuất hiện ngày càng nhiều trên đường phố, trở thành phương tiện mưu sinh của nhiều người dân Ấn Độ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T14:50:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Thương hiệu hàng không quen thuộc với hàng triệu người chính thức khép lại hành trình sau 38 năm: Hàng chục tiếp viên cúi đầu cảm ơn, ôm nhau bật khóc trong ngày chia tay",
+      "url": "https://cafef.vn/thuong-hieu-hang-khong-quen-thuoc-voi-hang-trieu-nguoi-chinh-thuc-khep-lai-hanh-trinh-sau-38-nam-hang-chuc-tiep-vien-cui-dau-cam-on-om-nhau-bat-khoc-trong-ngay-chia-tay-188261217195925019.chn",
+      "summary": "22h01 ngày 16/12 (giờ địa phương) khi thông báo “Chuyến bay Asiana Airlines OZ1035 đã hạ cánh an toàn” vang lên tại sân bay quốc tế Gimpo (Hàn Quốc), khu vực sảnh đến quốc tế lập tức bùng lên những tiếng reo hò và tràng pháo tay.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T14:21:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "AI phát hiện dữ liệu bất thường trong 750 bài báo khoa học, trong đó có nghiên cứu của nhà khoa học đoạt giải Nobel",
+      "url": "https://cafef.vn/ai-phat-hien-du-lieu-bat-thuong-trong-750-bai-bao-khoa-hoc-trong-do-co-nghien-cuu-cua-nha-khoa-hoc-doat-giai-nobel-188261217200222345.chn",
+      "summary": "Hai chuyên gia độc lập sử dụng AI rà soát hàng triệu công trình khoa học và phát hiện khoảng 750 bài báo có dữ liệu trùng khớp với các chuỗi số do máy tính tạo ra.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T14:20:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Ai là người nghĩ ra từ 'robot' và nghĩa gốc của nó là gì?",
+      "url": "https://cafef.vn/ai-la-nguoi-nghi-ra-tu-robot-va-nghia-goc-cua-no-la-gi-188261217195739438.chn",
+      "summary": "Không phải kỹ sư hay nhà sáng chế, người đầu tiên nghĩ ra từ \"robot\" là một họa sĩ, xuất phát từ \"robota\" trong tiếng Séc cổ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T13:52:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Hàng chục nhóm đặc nhiệm Nga đột kích Zaporizhzhia, Kiev lệnh sơ tán khẩn 11 khu dân cư - Kremlin có động thái nóng",
+      "url": "https://cafef.vn/hang-chuc-nhom-dac-nhiem-nga-dot-kichzaporizhzhia-kiev-lenh-so-tan-khan-11-khu-dan-cu-kremlin-co-dong-thai-nong-188261217195459165.chn",
+      "summary": "Theo TST, một tuyên bố đáng chú ý của Tổng thống Vladimir Putin đang làm dấy lên nhiều nhận định xung quanh.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T13:26:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Tìm thấy lô chip Nvidia trị giá hơn 5.200 tỷ bị đánh cắp ở Mỹ",
+      "url": "https://cafef.vn/tim-thay-lo-chip-nvidia-tri-gia-hon-5200-ty-bi-danh-cap-o-my-188261217195850433.chn",
+      "summary": "Bị phát hiện từ một vụ báo mất xe đầu kéo trên cao tốc bang California, cảnh sát Mỹ bất ngờ thu giữ lô chip Nvidia ước tính hơn 200 triệu USD (hơn 5.223 tỷ đồng). Đáng chú ý, hai nghi phạm bị tạm giữ chỉ chịu mức bảo lãnh 100.000 USD mỗi người, chỉ bằng 1 phần 2.000 lần giá trị tang vật.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T13:20:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "NYT: Mỹ bất ngờ trở thành đối tác thương mại hàng đầu của Cuba: Chuyện gì đang xảy ra?",
+      "url": "https://cafef.vn/nyt-my-bat-ngo-tro-thanh-doi-tac-thuong-mai-hang-dau-cua-cuba-chuyen-gi-dang-xay-ra-188261217195335209.chn",
+      "summary": "Kim ngạch xuất khẩu của Mỹ sang Cuba đã tăng gấp đôi trong 10 tháng đầu năm 2026, đúng vào thời điểm nền kinh tế Cuba suy thoái.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T12:54:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Một số doanh nghiệp báo lỗ khi nộp thuế, báo lãi lúc vay ngân hàng",
+      "url": "https://cafef.vn/mot-so-doanh-nghiep-bao-lo-khi-nop-thue-bao-lai-luc-vay-ngan-hang-188261217211417927.chn",
+      "summary": "TS. Đào Minh Tú - Phó Chủ tịch kiêm Tổng Thư ký Hiệp hội Ngân hàng Việt Nam - chỉ ra những bất cập về tính minh bạch của thông tin trong hoạt động cấp tín dụng. Theo ông, thực tế hiện nay, một số doanh nghiệp khi nộp thuế thì báo cáo lỗ, nhưng khi đi vay ngân hàng lại báo cáo lãi rất nhiều.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T14:14:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "MSB đồng hành đưa “thần đồng piano” Lang Lang trở lại Việt Nam",
+      "url": "https://cafef.vn/msb-dong-hanh-dua-than-dong-piano-lang-lang-tro-lai-viet-nam-188261217181650326.chn",
+      "summary": "Sau 8 năm, công chúng Việt Nam sẽ được tái ngộ “thần đồng” Lang Lang – một trong những nghệ sỹ piano hàng đầu thế giới – trong hai đêm độc tấu tại Nhà hát Hồ Gươm vào ngày 18 và 20/12.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T12:30:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Agribank được vinh danh Doanh nghiệp thực thi ESG toàn diện năm 2026",
+      "url": "https://cafef.vn/agribank-duoc-vinh-danh-doanh-nghiep-thuc-thi-esg-toan-dien-nam-2026-188261217181735355.chn",
+      "summary": "Ngày 16/12/2026, Agribank được vinh danh Doanh nghiệp thực thi ESG toàn diện tại Vietnam ESG Awards 2026 do Báo Dân trí tổ chức.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T12:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Chị Phan Thị Hồng Ngọc – Từ người tạo dựng tài sản đến người đồng hành bảo vệ di sản",
+      "url": "https://cafef.vn/chi-phan-thi-hong-ngoc-tu-nguoi-tao-dung-tai-san-den-nguoi-dong-hanh-bao-ve-di-san-188261217172337187.chn",
+      "summary": "Trước khi gắn bó với AIA Việt Nam, chị Phan Thị Hồng Ngọc từng điều hành chuỗi ba trường mầm non tại Biên Hòa, tham gia đầu tư bất động sản, chứng khoán và ấp ủ kế hoạch kinh doanh trong lĩnh vực ẩm thực.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-17T12:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T17:42:57",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T17:30:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T17:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T17:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T16:57:03",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T16:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T15:21:16",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T15:14:50",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T15:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T14:39:21",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T14:30:22",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T13:45:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+      "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+      "summary": "Commerce Secretary Howard Lutnick is due to provide his public testimony on his department's enforcement of chip export controls.",
+      "source": "CNBC Tech",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-17T12:43:19",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+      "source": "The Verge AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-17T15:00:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "source": "The Verge AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-17T13:30:00",
+      "first_seen": "2026-12-18T00:54:45+07:00"
+    }
+  ],
   "sent_slots": {
     "2026-12-14": [
       "night"
