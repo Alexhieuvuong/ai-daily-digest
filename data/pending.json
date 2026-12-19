@@ -470,12 +470,249 @@
       "category_label": "🤖 AI",
       "published": "2026-12-19T13:00:00",
       "first_seen": "2026-12-19T22:53:38+07:00"
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-19T18:19:58",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "summary": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-16T01:30:39",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "The economy isn't doing Main Street many favors",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T17:00:32",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "summary": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T15:45:12",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+      "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T03:30:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T19:25:23",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T20:34:26",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+      "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+      "summary": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-15T00:06:26",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "5 lưu ý khi canh mua cổ phiếu giữa lúc thị trường rung lắc",
+      "url": "https://vnexpress.net/5-luu-y-khi-canh-mua-co-phieu-giua-luc-thi-truong-rung-lac-5157826.html",
+      "summary": "Thị trường biến động mở ra cơ hội mua cổ phiếu giá thấp, nhưng cũng tiềm ẩn rủi ro bắt đáy sớm, cần lưu ý gì trước khi xuống tiền?",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-19T17:13:43",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Chứng khoán Việt Nam đang \"rẻ\" đến mức nào?",
+      "url": "https://cafef.vn/chung-khoan-viet-nam-dang-re-den-muc-nao-188261219224241234.chn",
+      "summary": "Maybank dự báo lãi suất sẽ duy trì ở mức cao trong nửa đầu năm 2027 trước khi hạ nhiệt dần về cuối năm.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:06:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Quỹ vàng lớn nhất thế giới bất ngờ mạnh tay gom 14 tấn vàng trong một ngày, lớn nhất 15 tháng",
+      "url": "https://cafef.vn/quy-vang-lon-nhat-the-gioi-bat-ngo-manh-tay-gom-14-tan-vang-trong-mot-ngay-lon-nhat-15-thang-188261219231659999.chn",
+      "summary": "Trong lúc giá vàng thế giới trải qua tuần giảm thứ hai liên tiếp, SPDR Gold Trust bất ngờ có động thái mua vào mạnh nhất kể từ tháng 9/2025, với lượng vàng trị giá gần 1,7 tỷ USD.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:03:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Đối thủ một thời của Hòa Phát công bố thông tin quan trọng liên quan đến thủ tục phá sản",
+      "url": "https://cafef.vn/doi-thu-mot-thoi-cua-hoa-phat-cong-bo-thong-tin-quan-trong-lien-quan-den-thu-tuc-pha-san-188261219224113126.chn",
+      "summary": "Thép Pomina cho biết các nhà máy đã đi vào hoạt động và khôi phục dòng tiền. Tuy nhiên, doanh nghiệp vừa công bố thông tin về việc tòa án thụ lý đơn yêu cầu áp dụng thủ tục phá sản của một chủ nợ.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:03:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Chủ tịch VNDirect Phạm Minh Hương: Hầu như những người bám bảng giá và nhìn bảng giá là những người mất tiền nhiều nhất",
+      "url": "https://cafef.vn/chu-tich-vndirect-pham-minh-huong-hau-nhu-nhung-nguoi-bam-bang-gia-va-nhin-bang-gia-la-nhung-nguoi-mat-tien-nhieu-nhat-188261219223439726.chn",
+      "summary": "Theo bà Phạm Minh Hương, những người thực sự kiếm được tiền trên thị trường chứng khoán lại thường ít nhìn bảng giá hơn, bởi việc liên tục theo dõi biến động giá dễ khiến nhà đầu tư bị chi phối bởi cảm xúc.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:02:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Lịch chốt quyền cổ tức tuần 21-25/12: Cổ tức tiền mặt cao nhất hơn 241%",
+      "url": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-21-25-12-co-tuc-tien-mat-cao-nhat-hon-241-188261219222749461.chn",
+      "summary": "Tuần tới có 17 doanh nghiệp chốt quyền trả cổ tức bằng tiền mặt, với tỷ lệ cao nhất hơn 241% và thấp nhất là 3,5%.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:01:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Tàu ngầm hạt nhân Perm đặt ra thách thức cực lớn cho NATO ở Đại Tây Dương",
+      "url": "https://cafef.vn/tau-ngam-hat-nhan-perm-dat-ra-thach-thuc-cuc-lon-cho-nato-o-dai-tay-duong-188261219222423655.chn",
+      "summary": "Tàu ngầm mang tên lửa siêu thanh đầu tiên của Nga đã cập bến căn cứ Hạm đội phương Bắc, sẵn sàng cho hoạt động chống lại NATO ở Đại Tây Dương",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T16:42:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Xuất hiện hố tử thần xẻ đôi con đường giữa lòng New York vào 3 giờ sáng",
+      "url": "https://cafef.vn/xuat-hien-ho-tu-than-xe-doi-con-duong-giua-long-new-york-vao-3-gio-sang-188261219222216689.chn",
+      "summary": "Giới chức thành phố cho biết một hố sụt lớn đã xuất hiện và nhiều tòa nhà phải sơ tán sau sự cố vỡ đường ống nước chính ở Brooklyn.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T15:59:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Loạt cổ phiếu ngân hàng nhỏ tăng mạnh",
+      "url": "https://cafef.vn/loat-co-phieu-ngan-hang-nho-tang-manh-188261219202910157.chn",
+      "summary": "Tuần qua, có 2 cổ phiếu ngân hàng tăng hơn 20%. Trong đó, KLB của Kienlongbank đã có 18 phiên tăng liên tiếp với mức tăng gần 125%.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T17:28:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Một giám đốc bị bắt về hành vi lừa đảo từ hình thức kêu gọi góp vốn đầu tư bất động sản",
+      "url": "https://cafef.vn/mot-giam-doc-bi-bat-ve-hanh-vi-lua-dao-tu-hinh-thuc-keu-goi-gop-von-dau-tu-bat-dong-san-18826121919200248.chn",
+      "summary": "Ngày 19/12, Cơ quan Cảnh sát điều tra Công an TP. Hồ Chí Minh cho biết đã ra Quyết định khởi tố bị can và Lệnh bắt bị can để tạm giam đối với Trần Tấn Đạt về tội “Lừa đảo chiếm đoạt tài sản” thông qua hình thức kêu gọi góp vốn đầu tư bất động sản.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T16:19:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Ngày 19/12, gửi dưới 500 triệu đồng kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB nhận được bao nhiêu tiền lãi?",
+      "url": "https://cafef.vn/ngay-19-12-gui-duoi-500-trieu-dong-ky-han-12-thang-tai-mb-vpbank-techcombank-sacombank-shb-hdbank-va-acb-nhan-duoc-bao-nhieu-tien-lai-188261219163811985.chn",
+      "summary": "Lãi suất tiết kiệm kỳ hạn 12 tháng tại MB, VPBank, Techcombank, Sacombank, SHB, HDBank và ACB dao động từ 4,8% đến 6,8%/năm. Với khoản tiền gửi 400 triệu đồng, khách hàng có thể nhận được từ 19,2 triệu đến 27,2 triệu đồng tiền lãi khi đáo hạn.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-19T09:36:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "summary": "NYC passed a separate ban on December 12.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-19T21:26:42",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-19T20:43:28",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-19T20:05:57",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-19T18:00:00",
+      "first_seen": "2026-12-20T06:00:19+07:00"
+    },
+    {
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-19T17:23:18",
+      "first_seen": "2026-12-20T06:00:19+07:00"
     }
   ],
   "sent_slots": {
-    "2026-12-16": [
-      "noon"
-    ],
     "2026-12-17": [
       "noon"
     ],
