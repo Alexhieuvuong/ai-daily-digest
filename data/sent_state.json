@@ -4204,5 +4204,945 @@
       "lead": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
       "sent_at": "2026-12-18T18:17:01+07:00"
     }
+  },
+  "2026-12-19": {
+    "8db97f142e86804b": {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUVPQXFxU21FTS1vcXd6MWdHT2Jad2NKdmNUYll1cXM2MDJic2JiMXlWaWVvMW1CTWUtbzFldEw1akRjeTFqRnVjU1JrYllGaENUcGVTTUd2a0JNMkJBTUlMeDMtLW1PbGJ2MWdHQUg2aTRRcWlId0V1VVg0R0VVYUt1dGhLWDhkZFMwYV9Tdk5FUWRZRU9kMUM1dV9xV0dQUjN5U1Z5eUZuc0lXQzZKYjFiNXVLZHQ3MkppcWNzZEhWY240QmNpbDNqZzg2S3NfZGc?oc=5",
+      "title": "Danh sách 12 học sinh giành Huy chương Vàng Olympic quốc tế được tặng Huân chương Lao động hạng Nhất",
+      "source": "Người Quan Sát",
+      "lead": "Danh sách 12 học sinh giành Huy chương Vàng Olympic quốc tế được tặng Huân chương Lao động hạng Nhất Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "99b0209a707682f0": {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRXo0WkVlUWk0TWtiSUdmM3RmR3lKLU9idG85Q3B5N3FCeFhhWHZPRjJMRmY3b09LMkE2Y01Lc0dQLU9PcW4wNEhSSUxxRldwcG5CQmZhNkFKdW5tcWtFMDZuZmU4cTJmXy1XQjQ0VGIzcWdHOW9tQTdBWmRlYm1WWGI5LVdWeVNPX1FxekZfMEZGN3lhal9uVDVwUmVSVXBOaVo1QTZOSEFfcVc3WUNNR19GcXpDUE1rUklnTWdfeUQ0V3dQTFFUemtsZURCQjJDZmEzUDF4OA?oc=5",
+      "title": "Giám đốc Phân tích BSC: Việt Nam cần bình quân 7,7 triệu tỷ đồng vốn đầu tư mỗi năm, lãi suất khó giảm sâu",
+      "source": "Người Quan Sát",
+      "lead": "Giám đốc Phân tích BSC: Việt Nam cần bình quân 7,7 triệu tỷ đồng vốn đầu tư mỗi năm, lãi suất khó giảm sâu Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "cab8811d5d31b329": {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaXc4OHAzV0pRQnJsd292cU9makw5QnZyRWlySEFrekkxZ2w2VmdSWVJnVTF1WnJPbk5DMjB1U01NYmJNcUlCQXpJMThfQXo4NHViaVpjbGNSa3Q0b1NIM3RFSFNuZGx1ZkJsOFdGRVktRG9iZ1VlLUN2WVBKM3lBX052WFFBNGxob3Z5dzhRUm9feGFBNzlIM2JjY1ZwaTFYNkp1ckhsY0NDdk15WWtFSmxUWWZheXJON1E0LXBDWnlvSXFJeFUtSjFXMUl2Q1B4WVF3bw?oc=5",
+      "title": "Haidilao chi gần 389 tỷ đồng tặng vàng cho 10.000 nhân viên, từ người phục vụ đến quản lý đều được nhận",
+      "source": "Người Quan Sát",
+      "lead": "Haidilao chi gần 389 tỷ đồng tặng vàng cho 10.000 nhân viên, từ người phục vụ đến quản lý đều được nhận Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "0bd74c5f79235867": {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVBaU2diNHk1MkxoeGFpSmVfbGl1YTVIQlh6VHZrcUFWTUtrLURhaUlZRWR1Z1VnVF9mSTd0Q3FucmczLXF5Z29MR0NFRFF4X0NnQ1VEZ2VCVTRtLVF6RklGY1RVSXF0V0Y2TVFTZlVzajctZFdhYnBFdDYtSFFJVEJ6ek5tRHF2RzhETUZJYU55blhNamEyV1lMdnVLcVNaS2c?oc=5",
+      "title": "FPT mở văn phòng đầu tiên tại Tây Ban Nha, thúc đẩy chuyển đổi AI",
+      "source": "Người Quan Sát",
+      "lead": "FPT mở văn phòng đầu tiên tại Tây Ban Nha, thúc đẩy chuyển đổi AI Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "43c4ed91ba29cadf": {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcTFkWlhwUE1LTlEwV0hTakVhaER6emVjM3oxMFB6N3c4R0VkWF9VX2RIVXlrNkVSOHc3TWhlSWdsREtkeU93bzkwa0Z6aHBxZWtaTTBXbjBxczZjVGkycTVwUHctanlnSzlLQkNkaFhHY0V1ZWZPLTI1LXFQTV9RX3M5aG4zLUZwMlNJWHlQSm1YZw?oc=5",
+      "title": "Gia Lai trình Chính phủ đề án thành lập 5 phường mới",
+      "source": "Người Quan Sát",
+      "lead": "Gia Lai trình Chính phủ đề án thành lập 5 phường mới Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "16b57b7a1e4a8854": {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMERHN1RvZ2pIWjkyU1hjeGp0OEpiYVVpei00TW9tcERHWEtMUEtUV0JIZ3pVbDBFZVZYN09CVlpQbGJDU3Nud2p5UGo2cXoyZkJkQXgtMlJFSDdzVVgtYmlmWjJKWVVaOVdQNlgtOWc4TnpieTByWEtraERzU2YtOVllclJpWXhvYUlfMDhWRzZ2YnZxdkdLVWxYOFRfTFllWjZNcWw5RWw?oc=5",
+      "title": "Hòa Phát đầu tư gần 2.400 tỷ đồng mở rộng nhà máy tôn mạ tại Hưng Yên",
+      "source": "Người Quan Sát",
+      "lead": "Hòa Phát đầu tư gần 2.400 tỷ đồng mở rộng nhà máy tôn mạ tại Hưng Yên Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "8e7d5d55878a6c9f": {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMDRyMGQ1TWhQNEFOcXF1Qlp3Vnk4WXN4ZjZrZGtiZDZBRkVEc2lMWUNNdjBDS2pkZE90YXBJZ1U5bVh5aGM0VW42RnptMHRhcThtNzVKT25Ha1VYemxMdzZ0dldHYnlNYy0zUVByMmd2WU5FSGxXUTRSZHZLU3FnM0tEVlVPVTA2YUFGQzJscWptMFRqeVdObXlJSTJIcVNzSDZUcmdhODd0dWdmY0RKUlgweXRMSXUyVVNfUUpYZ1laVjdWN3B2T0NCT0ZESWM0bUFST2tyVkpsUkdFUVZMMC1aa1pzM2Rw?oc=5",
+      "title": "Cường quốc quân sự mạnh nhất thế giới chế tạo tàu sân bay 100.000 tấn, dài hơn 3 sân bóng đá và có thể mang 65 máy bay",
+      "source": "Người Quan Sát",
+      "lead": "Cường quốc quân sự mạnh nhất thế giới chế tạo tàu sân bay 100.000 tấn, dài hơn 3 sân bóng đá và có thể mang 65 máy bay Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e12308ad25c7d5c0": {
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOGJkTXNoOEhHdnlkZVJOX1U3TllPbUF3aENEczBfR3VnWHgyMTY2ZWgtQVBidEI1cml0NEpsOWpCamlkQVQ2RHUyYXIwN0lSU3pEX3E2QWhRSVVpa1Viem1URU5sR2J4OUZGd0JROTdSejUyYlhoclpQRjdHY1prZFFCX1M3bzlZTzFrd00zSGx2dzNBakdoeHhFNGgwWV9tNU9nTlktOGU0cFlKWWhGRWVVQ2dETlY0RjFwcFBGWmJPQTdnMkR5ZHA3VWMyZm5YOFJOdjd5WWlWNnItaGJGck9yVTdxMG1ZMjNqUlNYVk5RSlRGQ0FDNkFLZw?oc=5",
+      "title": "Phó Cục trưởng Cục Quản lý đất đai: Người dân có quyền chuyển đổi đất nhưng cơ quan đăng ký không dám làm vì sợ phát sinh bồi thường",
+      "source": "Người Quan Sát",
+      "lead": "Phó Cục trưởng Cục Quản lý đất đai: Người dân có quyền chuyển đổi đất nhưng cơ quan đăng ký không dám làm vì sợ phát sinh bồi thường Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d21d6223e2650efe": {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQW9BSU4zYjZ4YkMtZjgtQmdOcnBMdHdneGlzOGx2Z0RFcWFoZ2g1V2lybzdMOGVzOVdtcm85M3VXQ1k2cGZ2aFp4cU1wVEV0allRaTc4R3BDY0RWNDVyMmJCV0xZTE80c0txaFRtSy1KMDlMbkJtc2p1NklzUGtaSk43N0Eyb2tnMjhZZkg5VVItcUVwLW1jN0pOZ0tIY3dyakY0dw?oc=5",
+      "title": "Hình ảnh truyền hình hé lộ loạt vũ khí mới của quân đội Trung Quốc",
+      "source": "Người Quan Sát",
+      "lead": "Hình ảnh truyền hình hé lộ loạt vũ khí mới của quân đội Trung Quốc Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f96acd98be210784": {
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "source": "CNBC Top News",
+      "lead": "",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "06709876b3d01bb7": {
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "source": "CNBC Top News",
+      "lead": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1278a8146e44c73a": {
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "source": "CNBC Top News",
+      "lead": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "743920e418013fac": {
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC Top News",
+      "lead": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "635984dc69f8753d": {
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "source": "CNBC Top News",
+      "lead": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "30b8c9adc7ea30ab": {
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "source": "CNBC Top News",
+      "lead": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a12be9d1470e739f": {
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "source": "CNBC Top News",
+      "lead": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "5b90c695fa019497": {
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "source": "CNBC Top News",
+      "lead": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "b189a42b8d293f68": {
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "source": "CNBC Top News",
+      "lead": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "76c68e6a7e1080eb": {
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "source": "CNBC Top News",
+      "lead": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "187aeeea81531a03": {
+      "url": "https://vnexpress.net/chu-nha-may-loc-hoa-dau-dung-quat-muon-giu-lai-loi-nhuan-de-tai-dau-tu-5157716.html",
+      "title": "Chủ nhà máy lọc hóa dầu Dung Quất muốn giữ lại lợi nhuận để tái đầu tư",
+      "source": "VnExpress Kinh doanh",
+      "lead": "BSR, chủ nhà máy lọc dầu Dung Quất, kiến nghị được giữ lại lợi nhuận, vay tín dụng dài hạn đặc thù để có nguồn lực đầu tư các dự án lọc hóa dầu, năng lượng quy mô lớn.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "8b1369b0a575d858": {
+      "url": "https://vnexpress.net/vietjet-vao-top-10-noi-lam-viec-tot-nhat-viet-nam-2026-5157703.html",
+      "title": "Vietjet vào top 10 'Nơi làm việc tốt nhất Việt Nam 2026'",
+      "source": "VnExpress Kinh doanh",
+      "lead": "Vietjet được xếp hạng \"Nơi làm việc tốt nhất Việt Nam 2026\" trong ngành Logistics - nhóm vận tải hành khách, đánh dấu năm thứ tư liên tiếp hãng có tên trong danh sách này.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "24ec1f881949fb78": {
+      "url": "https://vnexpress.net/sun-phuquoc-airways-mo-ban-ve-hai-duong-bay-thang-toi-tokyo-busan-5157766.html",
+      "title": "Sun PhuQuoc Airways mở bán vé hai đường bay thẳng tới Tokyo, Busan",
+      "source": "VnExpress Kinh doanh",
+      "lead": "Sun PhuQuoc Airways mở bán vé hai đường bay TP HCM - Tokyo (Nhật Bản) và Phú Quốc - Busan (Hàn Quốc), dự kiến khai thác lần lượt từ tháng 2 và tháng 3/2027.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "557a2ce2b665d582": {
+      "url": "https://cafef.vn/chu-tich-vsdc-de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-188261218222824416.chn",
+      "title": "Chủ tịch VSDC đề xuất \"chứng khoán hóa các khoản vay bất động sản\"",
+      "source": "CafeF Chứng khoán",
+      "lead": "Vấn đề được Chủ tịch VSDC đặc biệt lưu ý là nguồn vốn dành cho lĩnh vực bất động sản.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "416cbf0df6ba9028": {
+      "url": "https://cafef.vn/co-phieu-mot-tap-doan-cong-nghe-tang-boc-50-sau-3-tuan-chuyen-gia-chi-ra-cau-chuyen-lon-phia-sau-188261218224352468.chn",
+      "title": "Cổ phiếu một tập đoàn công nghệ \"tăng bốc\" 50% sau 3 tuần, chuyên gia chỉ ra câu chuyện lớn phía sau",
+      "source": "CafeF Chứng khoán",
+      "lead": "Theo chuyên gia NSI, kỳ vọng thay đổi cơ chế giá điện cho trung tâm dữ liệu đang thu hút sự quan tâm của thị trường, song vẫn còn những điều nhà đầu tư cần phân biệt.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "c3740780693e1958": {
+      "url": "https://cafef.vn/chu-tich-fiingroup-viet-nam-dung-truoc-co-hoi-nang-hang-kep-188261218223014228.chn",
+      "title": "Chủ tịch FiinGroup: Việt Nam đứng trước cơ hội \"nâng hạng kép\"",
+      "source": "CafeF Chứng khoán",
+      "lead": "Theo ông Nguyễn Quang Thuân, Chủ tịch FiinGroup và FiinRatings, nâng hạng tín nhiệm quốc gia mang ý nghĩa chiến lược đối với Việt Nam, mở ra cơ hội tiếp cận các nguồn vốn quốc tế với chi phí thấp hơn,",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "595f28bb168eb195": {
+      "url": "https://cafef.vn/them-1-tuan-rut-von-cua-khoi-ngoai-va-cau-chuyen-trai-nguoc-tai-hai-co-phieu-ngan-hang-188261218171348407.chn",
+      "title": "Thêm 1 tuần rút vốn của khối ngoại và câu chuyện trái ngược tại hai cổ phiếu ngân hàng",
+      "source": "CafeF Chứng khoán",
+      "lead": "Trong bối cảnh thị trường diễn biến phân hóa, giao dịch của nhà đầu tư nước ngoài tiếp tục là điểm đáng chú ý.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f25f7c7b9065f16d": {
+      "url": "https://cafef.vn/chuyen-doi-ten-cua-cac-hang-hang-khong-viet-nam-vietjet-tung-suyt-mang-ten-khac-mot-hang-tro-lai-ten-khai-sinh-sau-12-nam-188261218154040233.chn",
+      "title": "Chuyện đổi tên của các hãng hàng không Việt Nam: Vietjet từng suýt mang tên khác, một hãng trở lại tên khai sinh sau 12 năm",
+      "source": "CafeF Chứng khoán",
+      "lead": "Có hãng đổi tên vì sự xuất hiện của cổ đông ngoại, có hãng lấy lại thương hiệu từng từ bỏ hơn một thập kỷ trước, cũng có cái tên chưa kịp xuất hiện trên bầu trời đã đi vào quá khứ.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "6ea370dffff66e19": {
+      "url": "https://cafef.vn/ly-do-ngan-hang-dua-tang-von-188261218220446458.chn",
+      "title": "Lý do ngân hàng 'đua' tăng vốn",
+      "source": "CafeF Chứng khoán",
+      "lead": "Nhiều ngân hàng lên kế hoạch bổ sung hàng chục nghìn tỷ đồng vốn điều lệ. Đằng sau cuộc đua này là áp lực mở rộng tín dụng và đáp ứng những chuẩn mực an toàn ngày càng khắt khe.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2eace25bc5052347": {
+      "url": "https://cafef.vn/tong-giam-doc-vin-oil-gas-bac-tin-don-mua-co-phan-bsr-188261218202201525.chn",
+      "title": "Tổng giám đốc Vin Oil & Gas bác tin đồn mua cổ phần BSR",
+      "source": "CafeF Chứng khoán",
+      "lead": "Ông Trần Lê Phương – Tổng giám đốc Vin Oil & Gas, thuộc Tập đoàn Vingroup đã chính thức xác nhận Vin Oil & Gas không tham gia mua cổ phần BSR. \"Mục tiêu đầu tư kinh doanh và vận hành khai thác các dự ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1b9eb9b41752c8da": {
+      "url": "https://cafef.vn/chung-khoan-pinetree-co-tong-giam-doc-moi-tu-ngay-18-12-2026-188261218190117632.chn",
+      "title": "Chứng khoán Pinetree có Tổng Giám đốc mới từ ngày 18/12/2026",
+      "source": "CafeF Chứng khoán",
+      "lead": "Ông Lee Jun Hyuck sẽ chuyển giao vị trí Tổng Giám đốc Công ty Cổ phần Chứng khoán Pinetree cho ông Chung Woo Chang kể từ ngày 18/12/2026.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "7a14dbc16003a9ac": {
+      "url": "https://cafef.vn/tho-san-tam-sieu-cao-duoc-lien-xo-su-dung-de-ban-ha-khi-cau-trinh-sat-my-188261218222454314.chn",
+      "title": "Thợ săn tầm siêu cao được Liên Xô sử dụng để bắn hạ khí cầu trinh sát Mỹ",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Để chống lại khinh khí cầu của Mỹ, các nhà thiết kế Liên Xô đã chế tạo ra một loại",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "63ab35b16537cc1a": {
+      "url": "https://cafef.vn/bao-my-tiet-lo-ngoai-truong-rubio-ngung-nhan-cuoc-goi-cua-ong-zelensky-18826121822221849.chn",
+      "title": "Báo Mỹ tiết lộ Ngoại trưởng Rubio ngừng nhận cuộc gọi của ông Zelensky",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Báo Politico đưa tin Ngoại trưởng Mỹ Marco Rubio đã ngừng nhận các cuộc gọi của Tổng thống Ukraine Volodymyr Zelensky để đáp trả những chỉ trích của ông Zelensky nhằm vào Tổng thống Mỹ Donald Trump.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2c461eed11e76f01": {
+      "url": "https://cafef.vn/trung-quoc-bao-cao-ca-nhiem-mers-dau-tien-sau-11-nam-mot-benh-nhan-tu-vong-188261218212129009.chn",
+      "title": "Trung Quốc báo cáo ca nhiễm Mers đầu tiên sau 11 năm, một bệnh nhân tử vong",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Trung Quốc ngày 18/12 thông báo ghi nhận ba ca nhiễm hội chứng hô hấp Trung Đông (Mers) - một bệnh hô hấp do virus corona gây ra - tại khu vực Tân Cương, phía tây bắc nước này. Trong đó, một bệnh nhân",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e2a1937114fa6865": {
+      "url": "https://cafef.vn/bo-truong-thuong-mai-my-noi-alice-huang-co-the-sap-bi-truy-to-188261218212006942.chn",
+      "title": "Bộ trưởng Thương mại Mỹ nói Alice Huang có thể sắp bị truy tố",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Bộ trưởng Thương mại Mỹ cho biết Alice Huang, nữ doanh nhân bị cáo buộc có quan hệ tình cảm ngoài hôn nhân với CEO Nvidia Jensen Huang, sẽ sớm bị truy tố.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "9589f1aa82517759": {
+      "url": "https://cafef.vn/nguoi-viet-duoc-mien-visa-30-ngay-o-nhung-quoc-gia-nao-188261218194807887.chn",
+      "title": "Người Việt được miễn visa 30 ngày ở những quốc gia nào?",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Người Việt mang hộ chiếu phổ thông có thể nhập cảnh không cần xin visa trước tại nhiều quốc gia và vùng lãnh thổ, có những điểm cho phép lưu trú tối đa 30 ngày.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1b622774cb00e69e": {
+      "url": "https://cafef.vn/cong-bo-hinh-anh-ve-kho-vu-khi-cuc-lon-iraq-moi-thu-giu-duoc-188261218194334578.chn",
+      "title": "Công bố hình ảnh về kho vũ khí cực lớn Iraq mới thu giữ được",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Lực lượng an ninh Iraq vừa thu giữ hơn 180 UAV cùng nhiều tên lửa và thuốc nổ trong chiến dịch truy quét các nhóm vũ trang gần thủ đô Baghdad.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "710567c67253ff5b": {
+      "url": "https://cafef.vn/nga-doi-mat-suc-manh-dang-gom-o-bac-au-250-chien-dau-co-co-the-hanh-dong-ngay-tuc-thi-1882612181940023.chn",
+      "title": "Nga đối mặt 'sức mạnh đáng gờm' ở Bắc Âu: 250 chiến đấu cơ có thể hành động ngay tức thì",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Mục tiêu đặt ra là đạt trạng thái “sẵn sàng ngay lập tức”, cho phép không quân các nước Thụy Điển, Đan Mạch, Na Uy và Phần Lan có thể phối hợp hành động tức thì.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "ae2cb9af6cf2d7c0": {
+      "url": "https://cafef.vn/ngoai-truong-my-khong-con-nhan-cuoc-goi-tu-tong-thong-ukraine-zelensky-188261218192206942.chn",
+      "title": "Ngoại trưởng Mỹ không còn nhận cuộc gọi từ Tổng thống Ukraine Zelensky",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Ngoại trưởng Mỹ Marco Rubio được cho là không còn nhận cuộc gọi của Tổng thống Ukraine Volodymyr Zelensky, trong bối cảnh quan hệ giữa Kiev và Washington tiếp tục sóng gió.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "5577ef3b49f2b547": {
+      "url": "https://cafef.vn/kiev-so-tan-khan-huu-ngan-dnipro-phuong-tay-xon-xao-truoc-buc-anh-ong-lavrov-giua-luc-quan-nga-tien-len-188261218175718831.chn",
+      "title": "Kiev sơ tán khẩn hữu ngạn Dnipro, phương Tây xôn xao trước bức ảnh ông Lavrov giữa lúc quân Nga tiến lên",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Cùng với những diễn biến dồn dập, ông Zelensky cũng đưa ra tuyên bố khẩn cấp.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "92631216c1214e98": {
+      "url": "https://cafef.vn/cfo-cong-ty-cong-nghe-45-tuoi-bi-con-trai-16-tuoi-dam-tu-vong-188261218192603632.chn",
+      "title": "CFO công ty công nghệ 45 tuổi bị con trai 16 tuổi đâm tử vong",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Cảnh sát địa phương tin rằng hai cha con ông Michael Sang đã xảy ra tranh cãi trước vụ đâm dao.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "3f70e462f75162c0": {
+      "url": "https://cafef.vn/trung-quoc-trinh-lang-uav-danh-chan-tai-su-dung-188261218175415582.chn",
+      "title": "Trung Quốc trình làng UAV đánh chặn tái sử dụng",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Trung Quốc vừa ra mắt PLFR-1, mẫu máy bay không người lái (UAV) đánh chặn chi phí thấp, có thể thu hồi và tái sử dụng sau mỗi nhiệm vụ. Hệ thống được thiết kế nhằm đối phó các đàn UAV và duy trì khả n",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "57c48eee51d08e4c": {
+      "url": "https://cafef.vn/nhung-vu-khi-my-chiu-rui-ro-lon-nhat-truoc-khung-hoang-nguon-cung-dat-hiem-188261218175140295.chn",
+      "title": "Những vũ khí Mỹ chịu rủi ro lớn nhất trước khủng hoảng nguồn cung đất hiếm",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Từ tàu ngầm hạt nhân Virginia đến oanh tạc cơ tàng hình B-2, nhiều vũ khí chủ lực của Mỹ đang bộc lộ điểm yếu trong chuỗi cung ứng nguyên liệu đầu vào.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "b2d523f6d7301b57": {
+      "url": "https://cafef.vn/my-dang-chuan-bi-hop-dong-ban-may-bay-c-130j-tri-gia-6-ty-usd-188261218174921892.chn",
+      "title": "Mỹ đang chuẩn bị hợp đồng bán máy bay C-130J trị giá 6 tỷ USD",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Máy bay vận tải hạng trung C-130J Super Hercules vẫn là sản phẩm ăn khách của ngành công nghiệp quốc phòng Mỹ.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "c597ad75dcd1a176": {
+      "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-toi-18-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261217204149775.chn",
+      "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 18/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Chốt phiên 18/12, giá bán vàng miếng SJC tại phần lớn thương hiệu tăng 500.000 đồng/lượng lên mức 136 triệu đồng/lượng, trong khi giá vàng nhẫn tăng từ 100.000-500.000 đồng/lượng tại nhiều nhà vàng. T",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "0633fcea6fec471d": {
+      "url": "https://cafef.vn/thuc-hu-viec-cu-ong-80-tuoi-bi-tam-hoan-xuat-canh-vi-no-thue-14000-dong-188261218202009361.chn",
+      "title": "Thực hư việc cụ ông 80 tuổi bị tạm hoãn xuất cảnh vì nợ thuế 14.000 đồng",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Thuế TP. Hà Nội khẳng định cụ ông ngoài 80 tuổi bị tạm hoãn xuất cảnh không phải do khoản nợ thuế 14.000 đồng. Sau khi tiếp nhận đơn trình báo về việc bị mạo danh thành lập doanh nghiệp, cơ quan thuế ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "dfa50415235c1fb2": {
+      "url": "https://cafef.vn/bo-xay-dung-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-thang-10-2027-188261218201607374.chn",
+      "title": "Bộ Xây dựng đề xuất lùi mốc khai thác sân bay Long Thành sang tháng 10-2027",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Bộ Xây dựng vừa báo cáo Chính phủ về đề xuất lùi mốc khai thác Cảng hàng không quốc tế (CHKQT) Long Thành sang tháng 10-2027 thay vì từ 0 giờ ngày 24-12-2026 như kế hoạch.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "7b40bd46760c5c85": {
+      "url": "https://cafef.vn/de-xuat-8-tinh-thanh-pho-dau-tien-la-diem-den-cua-du-lich-y-te-188261218180202891.chn",
+      "title": "Đề xuất 8 tỉnh, thành phố đầu tiên là điểm đến của du lịch y tế",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Bộ Y tế đang hoàn tất dự thảo Đề án \"Phát triển du lịch y tế giai đoạn 2026-2030\" với đề xuất lựa chọn 8 tỉnh, thành phố đầu tiên là điểm đến của du lịch y tế cùng các nhóm sản phẩm y tế mà Việt Nam c",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "3a0411948e0a5249": {
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "source": "TechCrunch",
+      "lead": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2a95e29f26211926": {
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch",
+      "lead": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "179ba8432f00a75d": {
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "source": "CNBC Tech",
+      "lead": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1204f0073b13aaf5": {
+      "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "title": "Micron earnings test tech-fueled stock market rally",
+      "source": "CNBC Tech",
+      "lead": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "b8ba0cfe82df7e38": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "source": "The Verge AI",
+      "lead": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e32901e56ad5bb9d": {
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQ042N0FkbE5hMTVOVHVyLVlqM3VZMDF1d0dROS1Ocl9haU9jWFQtSFkweUhuekY1UUJJVGxBMzgxUS03TU0wSkhEbmNvZThFUnlQeEV4clctRmM0T3ZvdnhSVHE2cWFCcmF6Vno5SXRVNzYzano0S0xzNVNSbFFOdWxhNlhKdmF1YjF1Ynd1RkdTNWhOZjA2ZHhaSjVlRWZUUTJRTng2SWgtWjFkLWR6OS1QaUlxRFlvSG1RTGtwdzBWVGJhZVZUZ2QzdkU4YkZNZkIydF84VHN5V2FDc0FZUmRaQ2J4eFJwZEg3ZS0yaw?oc=5",
+      "title": "Huy động 50 công nhân, đưa 12.000 cây giàn giáo, 3.500 lốp xe lên bán đảo 'khỉ' để xây dựng tượng Bồ Tát cao bậc nhất Việt Nam",
+      "source": "Người Quan Sát",
+      "lead": "Huy động 50 công nhân, đưa 12.000 cây giàn giáo, 3.500 lốp xe lên bán đảo 'khỉ' để xây dựng tượng Bồ Tát cao bậc nhất Việt Nam Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "98a04f9295c39d2f": {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaGVxdGRoc2ZzVzZyVW96Z044Y2dGUU9rVmFiT2ttRG05RjNDdDVSY0tFOUdDbUNOV1ZPdUY0MkJGMFpNN1FHWkRiOFROVEJfUWV2MzdmRHZnWUx2SktMZzlrNm9vY2dUbE1DSExVM0w1cUpDMUtiaVlVZEpTZ21XbXZYVFZoTWRZNVBrWThOQU1mNjZWZzZaRTJ3NC0tRk5OZ3VrNzh2aXRyay1UcVdGRldYWlVNWmFKZFlvWVdkQURlbVlib0xnX2xMeTI0emR2N0ZxQ0hHNWZNOUlNb1VsV2s3WQ?oc=5",
+      "title": "40.000 tấn thép được nâng lên mái sân vận động VinFast - Trống Đồng, kỹ sư Vingroup, Đại Dũng đồng thanh hô khẩu hiệu",
+      "source": "Người Quan Sát",
+      "lead": "40.000 tấn thép được nâng lên mái sân vận động VinFast - Trống Đồng, kỹ sư Vingroup, Đại Dũng đồng thanh hô khẩu hiệu Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "95fd2b76ec55afa6": {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWUU1dzBFX29VVXVSYk9IZ2tnOWtXNk9IRHBtUzlib3JaSFdWWnlWLUV5QmF3dHJnTE83WlJ2bUQ2UXowci12X0tIaXYyLU41M3hlOHgxSnlkamRvOXlYTDZlVjlDaWdObUU5d1Z1UGJxcVJUNWlkN3dmQzZvZGI3blVUeGJmalJLRlVKVUZDa1NVdDV4Z0cxLUotUXpSdXlDajNUZkR3N1F1bkNqelFmbG1BZjVONEZpZmZSckU4YWs4QTUtN0FTMzVKZkZ6ZEdJRlhEQ3dza042QXhzcDZVcktnVlhobVFn?oc=5",
+      "title": "Truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho liệt sĩ chỉ huy trận đánh chìm ‘siêu tàu’ 2.500 tấn của Mỹ",
+      "source": "Người Quan Sát",
+      "lead": "Truy tặng danh hiệu Anh hùng Lực lượng vũ trang nhân dân cho liệt sĩ chỉ huy trận đánh chìm ‘siêu tàu’ 2.500 tấn của Mỹ Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d4b8893fc04df5cf": {
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "source": "CNBC Top News",
+      "lead": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "543157acbff2d5ca": {
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "source": "CNBC Top News",
+      "lead": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "069ac268e48b6033": {
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "source": "CNBC Top News",
+      "lead": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "4dc8d495b6054791": {
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "source": "CNBC Top News",
+      "lead": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1c160e20d53b04a7": {
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "source": "CNBC Top News",
+      "lead": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a509de55cfdbba4d": {
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "source": "CNBC Top News",
+      "lead": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "ab41575c83a34737": {
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "source": "CNBC Top News",
+      "lead": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2fafdaeeb2564cda": {
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "source": "CNBC Top News",
+      "lead": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e3fbd921918d36fd": {
+      "url": "https://vnexpress.net/xep-hang-giai-ngan-dau-tu-cong-cua-dia-phuong-bo-nganh-5157608.html",
+      "title": "Xếp hạng giải ngân đầu tư công của địa phương, bộ ngành",
+      "source": "VnExpress Kinh doanh",
+      "lead": "Khối bộ, ngành mới thực hiện 76% vốn đầu tư công tính đến ngày 10/12, thấp hơn nhiều mức 94% của địa phương, và đang giữ hai phần năm lượng vốn chưa giải ngân của cả nước.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "62f340323e02bd5f": {
+      "url": "https://vnexpress.net/sep-openai-doanh-nghiep-viet-loay-hoay-khai-thac-ai-5157540.html",
+      "title": "Sếp OpenAI: Doanh nghiệp Việt loay hoay khai thác AI",
+      "source": "VnExpress Kinh doanh",
+      "lead": "Doanh nghiệp Việt cần chuyển từ đặt câu hỏi sang giao việc cho AI nếu muốn thu hẹp khoảng cách năng lực và tăng cạnh tranh, theo đại diện OpenAI.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "9a10df5c5e1934f7": {
+      "url": "https://vnexpress.net/a-hau-duong-truong-thien-ly-nam-bao-nhieu-co-phan-tai-nam-a-bank-5157783.html",
+      "title": "Á hậu Dương Trương Thiên Lý nắm bao nhiêu cổ phần tại Nam A Bank?",
+      "source": "VnExpress Kinh doanh",
+      "lead": "Á hậu Dương Trương Thiên Lý đang đứng tên hơn 63 triệu cổ phiếu Ngân hàng Nam Á, tương đương nắm 2,94% vốn nhà băng.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "50ea5bb9efed1960": {
+      "url": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
+      "title": "Nợ xấu của các công ty tài chính tăng 14,9% trong nửa đầu năm 2026",
+      "source": "CafeF Chứng khoán",
+      "lead": "Dữ liệu tổng hợp từ 16 công ty tài chính trên thị trường của FiinRatings cho thấy chỉ trong nửa đầu năm 2026, dư nợ xấu tăng 14,9%, vượt tốc độ tăng trưởng cho vay (9,6%), trong khi bộ đệm thanh khoản",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f8358089343fe1a1": {
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "source": "TechCrunch",
+      "lead": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "8f27fff5087250b1": {
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch",
+      "lead": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "7b4c8269470ffac0": {
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source": "TechCrunch",
+      "lead": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "71252ca5563e4012": {
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "source": "TechCrunch",
+      "lead": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e50770d0887c8041": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge AI",
+      "lead": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "14866ec898281e2f": {
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge AI",
+      "lead": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "1c413f45c54df311": {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkZERmRYeFJZU1N0bHlFdWF2bGlzZGtUbXJDb3VOZHhSNEtFaW1aYnl2MjRvZVpsbm9FVXRoQkFDTXpSdzlEeUxUdFd3c25RaHlKTzEtdzBNeEZzdXl3YlZlZ3hUcVNad25hbVNOSi1ya2FLeHZhWlg5eENHOERxYmNVQ0JXUQ?oc=5",
+      "title": "Ca phẫu thuật 45 phút làm nên lịch sử y học",
+      "source": "Người Quan Sát",
+      "lead": "Ca phẫu thuật 45 phút làm nên lịch sử y học Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "33ad270ee2f62f55": {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlZsY09BV0V3SG5JQUtYX2FsTjcxaFBmZ1czU29YTlgwc1NtdnMxRU9hZjNhODE1QTFnWFNSbjQzdEFFUnc2U1Flb1lrM3hkR19EZTlCQk54TmoxWHFaQS1TMGFFcE05ZGtRMzJZRGZxeVQ0NHNmUjh6Q0p0SzcycldvcnloWGpoLXd0Yzh0MkNmWVk2enVqSERsazI?oc=5",
+      "title": "Tin vui lớn cho người mua nhà chưa có sổ đỏ từ ngày 1/7/2027",
+      "source": "Người Quan Sát",
+      "lead": "Tin vui lớn cho người mua nhà chưa có sổ đỏ từ ngày 1/7/2027 Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "090ce823ea04d3c6": {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFJqLWNtSEhyc25DekdMVVRyWUlnOWhPY1JlLWs3SWZHdlJGWEEzVGNyR0pKblQwWHNoZ3pPcUg4Vnc1VHZ2aUVlWDJWeGdtZG5RS3RqUnlHcWZ5TENESE95ZDNpc05CY2tFNmtNTndkX0t3SW5yYkZSYURsWkU0ckpB?oc=5",
+      "title": "Cháy lớn ở Cần Thơ, đang tìm kiếm 5 người",
+      "source": "Người Quan Sát",
+      "lead": "Cháy lớn ở Cần Thơ, đang tìm kiếm 5 người Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d790049609293247": {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1MxXzdQLTVrWjlGV280ejRmRDhiYUVfeEw1LVRLZ2pZbGk0Q1RYQ2xsUXpyQ0dsVXRJX3lVSzBqY09Way1GYzBaOC1haDlNMFdNNmhGbXRSWERpcFJJUDY1SUtHM2h4SGdtdFJXejFwcTRvS1RwanRJV3Vwa3pjOExRV2lJLUlrenN5TThhOVFmdWVtdWZrdGE1QXAtX0NsWkxWdg?oc=5",
+      "title": "Cung đường đèo duy nhất TP. HCM, chỉ dài 5km, mang một cái tên độc lạ",
+      "source": "Người Quan Sát",
+      "lead": "Cung đường đèo duy nhất TP. HCM, chỉ dài 5km, mang một cái tên độc lạ Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a29a3d18126dd84f": {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORndnd3JiZ2dUd1JsZkNUNnd0cTh4ZDdTc0UxSDVsMDM1YUhVSm1SRzYtTTZfbjRRemFYUkF2ZlBYM1h6MVlUeTVHbmV5aEVxbFhWT19PYm0wS19lNUtMNExaUTQ1UUMwd1lvbm9vdXM2eTN4SmJrOE5nUEpfV3VkcE9uRlc1ZVRVa0FGZmVhb2Z0ZlE?oc=5",
+      "title": "Anthropic chính thức gia nhập câu lạc bộ 2.000 tỷ USD",
+      "source": "Người Quan Sát",
+      "lead": "Anthropic chính thức gia nhập câu lạc bộ 2.000 tỷ USD Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e3a8dfc5302958a4": {
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXlMckdrWFRfS29UNkQ1eUZnbnkwU1Y3T05tOE1FcUp2Qk5LQS1sN0g3VXhWck9GRnlrMWFUeE5PUXE0Tk1Hd281dVlnTDBqTEF6SE9NY3hMZzBYYVlUUkdLZ2JZWUN3MHRfR3ZWV2tSR1pCQ2VYQ3R2dE92WXg2SDhKUUZTMjhHQU55THV0dzczd0wtX040aVJJSlZuZ3VfaVRpRklfdmtnU21pN25MbC16cw?oc=5",
+      "title": "Chuyên gia Bệnh viện Bạch Mai chỉ ra nhóm người cần khám, sàng lọc ung thư gan",
+      "source": "Người Quan Sát",
+      "lead": "Chuyên gia Bệnh viện Bạch Mai chỉ ra nhóm người cần khám, sàng lọc ung thư gan Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "6ee1884d70e0a1d7": {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3dVVkhXaS1nbHFtSC1NZWU1Z2NJX3lxNDl5d2ktYWlMa0tEVkx6cWVmc2xmOWJ0TDhHLXFDcldHTG80N3FQZDAyNmhaSThyMmlzOFhOczJiMkc3SW91b1JLV3Z5YmwtSW1nbDc4di1LVmxqWF9JRmhhYi1qSVExMkxzdURrcFFNMnZ1VlFLcjNyNThqNzFDWg?oc=5",
+      "title": "Hướng dẫn tích hợp 12 loại giấy tờ trên VNeID nhanh chóng",
+      "source": "Người Quan Sát",
+      "lead": "Hướng dẫn tích hợp 12 loại giấy tờ trên VNeID nhanh chóng Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "75a3f46e0c9a20a5": {
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcFdyZWFsZGZpU3BuLVUxUWRidjVXUW5pMEkyYzMxUjY2NGg2N0JSWHpTVWRHVFpZb2tzR0tFQ1pvMXRSYTdsMWVHdTNOcENOWVVwaUk2di13SEdMcmNHVjIyeVlrT2VfeFhDdEkzYmFIdzBLRGpycFhJdk01Sm5pdFZadDJoVE8wQnZpNjFMZ3h3d2R1M3Z0ZzJJZDVqUDhGaUY1X1gxVVZWNVQ4N0ZqYzdhalRSR1hVOVVweWlwRWNBZm9CN2ctUGM2SXM?oc=5",
+      "title": "Lịch chốt quyền cổ tức và thưởng tuần 21-25/12: CMG, DHG, VGT, BMI thanh toán; tỷ lệ cao nhất hơn 424%",
+      "source": "Người Quan Sát",
+      "lead": "Lịch chốt quyền cổ tức và thưởng tuần 21-25/12: CMG, DHG, VGT, BMI thanh toán; tỷ lệ cao nhất hơn 424% Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e2c4a014f1775006": {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdNenVqWXo1TVA3UmVhR1BKYlFOOHIyS1N6M1cxRWR3Tl9RdGFXT0NLMFhZbk5jM1ZxdXpjem90a3RYbjl6elQ3dGh3V2szckZyenNsZVhEZFhEelNwUzBpN2xoMTdIS25hNmVEeXpXQlkzVWIwQmdDOTE0ZUhhR3hEOUc4c2lzSG0xeTFyVFJINXpL?oc=5",
+      "title": "Đại học của Giáo sư giàu nhất Việt Nam có thay đổi lớn",
+      "source": "Người Quan Sát",
+      "lead": "Đại học của Giáo sư giàu nhất Việt Nam có thay đổi lớn Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "df43142670922d31": {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTE83SGpIcTQtTndZaHFWelNxTFotcEhaQ2h2T25vS1NjbkhubjJzMDY2WkNDcURKRlpEcDMySTEweEdNLVpwdm9jWThXZ0pmRWdiNEdOakl6b1VRdTRRdUZnTkxpMEViTmE0Z1NrSmdVbE41alhYemdoS2xiSTVYTnVsYmJ6Z3oxdjNoay1DS081OEQtRXdrMV9vZ0N6bFBRbzc3cmNhbWgweWVVMHpZeElLS01oOXNXRTVSRXV4LXp6WjJLbjBHSDdYNDN3UQ?oc=5",
+      "title": "Nguyên Thứ trưởng Bộ Công Thương cảnh báo nguy cơ Lạng Sơn mất luồng hàng vào tay địa phương khác",
+      "source": "Người Quan Sát",
+      "lead": "Nguyên Thứ trưởng Bộ Công Thương cảnh báo nguy cơ Lạng Sơn mất luồng hàng vào tay địa phương khác Người Quan Sát",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "331c31eb9223af2c": {
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "source": "CNBC Top News",
+      "lead": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "575251b5e894abfa": {
+      "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "source": "CNBC Top News",
+      "lead": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a539bc579f5c9437": {
+      "url": "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
+      "title": "Bộ Công an đề nghị quy định kiểm soát số lượng người Việt vào casino",
+      "source": "CafeF Chứng khoán",
+      "lead": "Bộ Công an đề nghị Bộ Tài chính bổ sung quy định kiểm soát của cơ quan có thẩm quyền đối với việc doanh nghiệp kê khai số lượng người Việt Nam mua vé vào casino",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "0e42a680e888ce63": {
+      "url": "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
+      "title": "Lý do nhiều doanh nghiệp kéo dài đăng ký mua cổ phiếu",
+      "source": "CafeF Chứng khoán",
+      "lead": "Lần thứ 2, Công ty CP Đầu tư Thương mại SMC phải kéo dài thời gian đăng ký và nộp tiền mua gần 37 triệu đơn vị trong đợt phát hành cổ phiếu.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "cbeba0209153cff1": {
+      "url": "https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn",
+      "title": "Vì sao lùi khai thác sân bay Long Thành đến tháng 10/2027?",
+      "source": "CafeF Chứng khoán",
+      "lead": "Bộ Xây dựng đánh giá việc lùi thời điểm khai thác sân bay Long Thành đến tháng 10/2027 giúp hoàn thiện đồng bộ hạ tầng, kéo dài thời gian vận hành thử, bảo đảm an toàn và chất lượng dịch vụ trước khi ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "02333ec05ca65469": {
+      "url": "https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn",
+      "title": "SAM Holdings đón cổ đông lớn mới",
+      "source": "CafeF Chứng khoán",
+      "lead": "Sau khi mua thêm 9,7 triệu cổ phiếu SAM trong phiên 16/12/2026, bà Phùng Thị Kim Thu trở thành cổ đông lớn tại SAM Holdings.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e37dd54cc348223d": {
+      "url": "https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn",
+      "title": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
+      "source": "CafeF Chứng khoán",
+      "lead": "Ngày 31/12/2026, Becamex Group chốt danh sách cổ đông phát hành gần 145 triệu cổ phiếu trả cổ tức.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "40dbac46ea330f37": {
+      "url": "https://cafef.vn/vietnam-airlines-thue-them-2-may-bay-bo-sung-90000-ghe-dip-tet-nguyen-dan-188261219090817137.chn",
+      "title": "Vietnam Airlines thuê thêm 2 máy bay, bổ sung 90.000 ghế dịp Tết Nguyên đán",
+      "source": "CafeF Chứng khoán",
+      "lead": "Vietnam Airlines sẽ thuê thêm 2 máy bay kèm tổ bay, qua đó bổ sung gần 450 chuyến bay với khoảng 90.000 ghế trên mạng bay nội địa trong cao điểm Tết Nguyên đán Đinh Mùi 2027. Dịp Tết Dương lịch, Vietn",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "8134075768a0e6ec": {
+      "url": "https://cafef.vn/chung-khoan-lps-da-giai-ngan-hon-gan-4200-ty-dong-von-huy-dong-tu-dot-ipo-188261219090452823.chn",
+      "title": "Chứng khoán LPS đã giải ngân hơn gần 4.200 tỷ đồng vốn huy động từ đợt IPO",
+      "source": "CafeF Chứng khoán",
+      "lead": "Chứng khoán LPS đã giải ngân gần 4.242,4 tỷ đồng trong tổng số hơn 4.256 tỷ đồng thu được từ đợt chào bán cổ phiếu lần đầu ra công chúng.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "05b8c618c8f7be33": {
+      "url": "https://cafef.vn/ba-chu-cong-ty-nhat-nam-va-2-pho-tong-giam-doc-bi-de-nghi-an-tu-chung-than-188261219090221865.chn",
+      "title": "Bà chủ Công ty Nhật Nam và 2 Phó tổng giám đốc bị đề nghị án tù chung thân",
+      "source": "CafeF Chứng khoán",
+      "lead": "Đại diện Viện kiểm sát khi nêu quan điểm luận tội đã đề nghị HĐXX tuyên phạt bị cáo Vũ Thị Thúy và hai cựu Phó tổng giám đốc Công ty Nhật Nam là bị cáo Trần Thiện Tâm và Trịnh Văn Tôn mức án tù chung ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "fa056fd1bb2af3bb": {
+      "url": "https://cafef.vn/hang-bay-cua-ty-phu-nguyen-thi-phuong-thao-tuyen-nguoi-khong-phai-tiep-vien-van-yeu-cau-ngoai-hinh-ua-nhin-cao-tu-1m58-xet-ca-chi-so-hinh-the-188261219083141468.chn",
+      "title": "Hãng bay của tỷ phú Nguyễn Thị Phương Thảo tuyển người: Không phải tiếp viên vẫn yêu cầu ngoại hình ưa nhìn, cao từ 1m58, xét cả chỉ số hình thể",
+      "source": "CafeF Chứng khoán",
+      "lead": "Vietjet chấp nhận ứng viên đến 40 tuổi, ưu tiên những người có kinh nghiệm làm việc trong ngành hàng không.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "b45972abfb8acbac": {
+      "url": "https://cafef.vn/dong-dat-72-do-ngoai-khoi-hien-tuong-la-tren-bau-troi-nhat-ban-gay-xon-xao-188261219154409443.chn",
+      "title": "Động đất 7,2 độ ngoài khơi, hiện tượng lạ trên bầu trời Nhật Bản gây xôn xao",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Sau trận động đất mạnh 7,2 độ ngoài khơi Hokkaido, những video ghi lại cảnh hàng trăm con chim đậu kín đường dây điện, bay thành đàn trên bầu trời Fukushima bất ngờ lan truyền trên mạng xã hội, làm dấ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2ef1e21bd1f72276": {
+      "url": "https://cafef.vn/ten-lua-trung-quoc-thanh-cong-cat-ha-canh-thang-dung-sai-so-chua-day-2-m-188261219151421501.chn",
+      "title": "Tên lửa Trung Quốc thành công cất hạ cánh thẳng đứng, sai số chưa đầy 2 m",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Tên lửa thử nghiệm Hỏa Điểu-6 của Trung Quốc bay cao 5 km trước khi quay trở lại, hạ cánh nhẹ nhàng cách vị trí mục tiêu chỉ 1,72 m.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2da276c2d74f9692": {
+      "url": "https://cafef.vn/nhung-nghe-kho-thay-the-hoan-toan-bang-ai-188261219154311248.chn",
+      "title": "Những nghề khó thay thế hoàn toàn bằng AI",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Những công việc này đòi hỏi sự hiện diện trực tiếp, trí tuệ cảm xúc và kỹ năng của con người mà AI không thể sao chép.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "4ab8264de1ce7163": {
+      "url": "https://cafef.vn/viec-tha-khoang-tau-vu-tru-co-nguoi-lai-moi-cua-roscosmos-da-that-bai-188261219154223636.chn",
+      "title": "Việc thả khoang tàu vũ trụ có người lái mới của Roscosmos đã thất bại",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Dù khoang chở hàng ATV thuộc tàu vũ trụ có người lái mới của Roscosmos không mở và mô hình thử nghiệm đã bị rơi.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a374eced43391c66": {
+      "url": "https://cafef.vn/gia-dau-the-gioi-bien-dong-manh-truoc-lo-ngai-du-cung-188261219154019465.chn",
+      "title": "Giá dầu thế giới biến động mạnh trước lo ngại dư cung",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Sau khi lùi về mức thấp nhất trong 4 tháng, tuần qua giá dầu thế giới bật tăng mạnh trước những lo ngại về gián đoạn nguồn cung tại Trung Đông. Tuy nhiên, triển vọng dư cung trong năm 2027 vẫn là yếu ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f7532f6859271c4f": {
+      "url": "https://cafef.vn/usd-tang-tam-tuan-lien-tiep-dong-yen-van-yeu-du-boj-nang-lai-suat-188261219133118479.chn",
+      "title": "USD tăng tám tuần liên tiếp, đồng yên vẫn yếu dù BoJ nâng lãi suất",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Đồng USD khép lại tuần tăng giá thứ tám liên tiếp, trong khi yên vẫn chịu sức ép dù BoJ nâng lãi suất lên mức cao nhất 31 năm. Chênh lệch lãi suất và lợi suất trái phiếu giữa Mỹ và Nhật Bản tiếp tục c",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "47842693c9df4276": {
+      "url": "https://cafef.vn/nhat-ban-canh-bao-nguy-co-dong-dat-manh-8-do-trong-tuan-toi-188261219133003463.chn",
+      "title": "Nhật Bản cảnh báo nguy cơ động đất mạnh 8 độ trong tuần tới",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Nhật Bản cảnh báo nguy cơ xảy ra động đất mạnh hơn trong vòng 1 tuần tới sau trận động đất 7,4 độ ngoài khơi đảo Hokkaido.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f5ba0a6ea06e965a": {
+      "url": "https://cafef.vn/dung-khoi-cong-san-van-dong-lon-gap-13-lan-san-my-dinh-tri-gia-hon-6000-ty-dong-lo-hen-den-nam-2028-188261219132843957.chn",
+      "title": "Dừng khởi công sân vận động lớn gấp 1,3 lần sân Mỹ Đình, trị giá hơn 6.000 tỷ đồng, lỡ hẹn đến năm 2028",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Dự án tiếp tục phải lùi thời điểm khởi công do vướng mắc về thủ tục hành chính.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "9254932f71460ce4": {
+      "url": "https://cafef.vn/nha-may-volvo-sap-san-xuat-xe-hang-khac-188261219112118872.chn",
+      "title": "Nhà máy Volvo sắp sản xuất xe hãng khác",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Volvo Cars vừa xác nhận sẽ sản xuất ô tô cho các thương hiệu khác tại nhà máy ở châu Âu, với điều kiện liên doanh mới được cổ đông thông qua.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "4ef22272093ab109": {
+      "url": "https://cafef.vn/hoi-dong-quan-tri-nvidia-tiet-lo-ly-do-dua-jensen-huang-tro-lai-ghe-ceo-188261219132609229.chn",
+      "title": "Hội đồng quản trị Nvidia tiết lộ lý do đưa Jensen Huang trở lại ghế CEO",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Những thông tin mới được tiết lộ trong bức thư do luật sư đại diện hội đồng quản trị Nvidia gửi Thượng nghị sĩ đảng Dân chủ Cory Booker, bang New Jersey.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "a6e25998ed548af3": {
+      "url": "https://cafef.vn/iran-dung-65-tan-vang-de-doi-pho-lenh-trung-phat-cua-my-the-nao-188261219132909039.chn",
+      "title": "Iran dùng 65 tấn vàng để đối phó lệnh trừng phạt của Mỹ thế nào?",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Iran nhập khẩu hơn 5,8 tỷ USD vàng nhằm duy trì nền kinh tế, bất chấp các lệnh trừng phạt và chiến dịch gây sức ép tài chính của Mỹ.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "46a4b3c066ace37b": {
+      "url": "https://cafef.vn/mau-thuan-bung-len-tai-nha-trang-sau-cuoc-dieu-tran-day-song-ve-nvidia-188261219103402185.chn",
+      "title": "Mâu thuẫn bùng lên tại Nhà Trắng sau cuộc điều trần ‘dậy sóng’ về Nvidia",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Việc Bộ trưởng Thương mại Howard Lutnick cố né tránh trách nhiệm trong vụ bê bối liên quan đến hãng chip Nvidia tại phiên điều trần trước Thượng viện khiến Bộ trưởng Tài chính Scott Bessent vô cùng tứ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "19570f7fe53fb351": {
+      "url": "https://cafef.vn/ukraine-pha-huy-he-thong-phong-khong-tor-m2dt-tri-gia-25-trieu-usd-cua-nga-188261219082238635.chn",
+      "title": "Ukraine phá hủy hệ thống phòng không Tor-M2DT trị giá 25 triệu USD của Nga?",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "GD&TĐ - Trung tâm Tác chiến Đặc biệt Omega của Ukraine thông báo vừa tham gia chiến dịch phá hủy tổ hợp phòng không Bắc Cực Tor-M2DT hiếm có của Nga.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "31156c71a0de2a3b": {
+      "url": "https://cafef.vn/my-ghi-nhan-muc-sut-giam-dan-so-do-di-cu-sau-72-nam-188261219090828211.chn",
+      "title": "Mỹ ghi nhận mức sụt giảm dân số do di cư sau 72 năm",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Theo số liệu do Cục Thống kê Dân số Mỹ công bố hôm 18/12 (theo giờ địa phương), lần đầu tiên sau 72 năm, số người rời khỏi Mỹ nhiều hơn số người nhập cư, khiến tốc độ tăng trưởng dân số chung của quốc",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "c250dc7abfdb175d": {
+      "url": "https://cafef.vn/chuyen-gi-dang-xay-ra-voi-cau-crimea-188261219105555735.chn",
+      "title": "Chuyện gì đang xảy ra với cầu Crimea?",
+      "source": "CafeF Tài chính quốc tế",
+      "lead": "Tất cả thiệt hại đối với cầu Crimea sau cuộc tấn công mới nhất của Lực lượng vũ trang Ukraine dự kiến sẽ được sửa chữa nhanh nhất.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "8adfe0871e792acb": {
+      "url": "https://cafef.vn/gia-vang-nhan-tron-vang-mieng-chieu-19-12-tai-pnj-doji-sjc-bao-tin-minh-chau-va-bao-tin-manh-hai-188261218210741481.chn",
+      "title": "Giá vàng nhẫn trơn, vàng miếng chiều 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Chiều 19/12, giá vàng trong nước đi ngang so với buổi sáng. So với cuối phiên hôm qua, giá bán vàng miếng SJC tại phần lớn thương hiệu giảm 500.000 đồng/lượng, về mức 135,5 triệu đồng/lượng, trong khi",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "7cad30b4dd929ad1": {
+      "url": "https://cafef.vn/de-xuat-chung-khoan-hoa-cac-khoan-vay-bat-dong-san-giam-ap-luc-cho-ngan-hang-188261219102358121.chn",
+      "title": "Đề xuất chứng khoán hóa các khoản vay bất động sản, giảm áp lực cho ngân hàng",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Nâng hạng thị trường chứng khoán không phải là đích đến, mà là điểm khởi đầu để hướng tới các nhà đầu tư, góp phần khơi thông nguồn vốn. Trong đó, cần phát triển sản phẩm mới cho thị trường để thu hút",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "fc89a8d1429e33b9": {
+      "url": "https://cafef.vn/triet-pha-duong-day-tin-dung-den-lien-tinh-nup-bong-cam-do-lai-suat-den-430-nam-188261219100051236.chn",
+      "title": "Triệt phá đường dây 'tín dụng đen' liên tỉnh núp bóng cầm đồ, lãi suất đến 430%/năm",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Từ những tờ rơi quảng cáo cho vay tiền, các trang mạng xã hội giới thiệu dịch vụ “hỗ trợ tài chính” đến những hợp đồng cầm cố tài sản được các đối tượng dựng lên để che giấu hoạt động cho vay lãi nặng",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "710ab047c4da225c": {
+      "url": "https://cafef.vn/mb-huy-dong-thanh-cong-1875-ty-usd-von-trung-va-dai-han-tu-thi-truong-quoc-te-giai-doan-20252026-188261219094543095.chn",
+      "title": "‏MB huy động thành công 1,875 tỷ USD vốn trung và dài hạn từ thị trường quốc tế giai đoạn 2025–2026‏",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "‏Với sự tham gia của 32 định chế tài chính quốc tế trong năm 2026, MB hoàn tất huy động và rút vốn 1,175 tỷ USD vốn trung dài hạn, nâng tổng nguồn vốn huy động giai đoạn 2025–2026 lên 1,875 tỷ USD, ti",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d32bef8256437d44": {
+      "url": "https://cafef.vn/mb-khai-truong-van-phong-dai-dien-tai-singapore-don-dong-von-toan-cau-vao-viet-nam-188261219094618263.chn",
+      "title": "MB khai trương Văn phòng đại diện tại Singapore, đón dòng vốn toàn cầu vào Việt Nam",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Trong bối cảnh đất nước đang đẩy nhanh hội nhập thị trường tài chính toàn cầu, MB sẵn sàng làm cầu nối đưa dòng vốn đầu tư từ các tập đoàn quốc tế, định chế tài chính, quỹ đầu tư và cộng đồng người Vi",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f9cb4b3216f5ed7c": {
+      "url": "https://cafef.vn/scb-chinh-thuc-len-tieng-ve-truong-hop-khach-hang-khong-the-thanh-toan-du-no-the-tin-dung-dung-han-do-he-thong-bao-tri-188261219095141511.chn",
+      "title": "SCB chính thức lên tiếng về trường hợp khách hàng không thể thanh toán dư nợ thẻ tín dụng đúng hạn do hệ thống bảo trì",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Ngân hàng TMCP Sài Gòn (SCB) cho biết đang khẩn trương rà soát các khoản phí và lãi phát sinh liên quan đến thẻ tín dụng trong thời gian bảo trì hệ thống, nhằm đảm bảo quyền lợi của khách hàng bị ảnh ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "264f5d4fe2fe8e47": {
+      "url": "https://cafef.vn/du-bao-no-xau-ngan-hang-trong-thoi-gian-toi-188261219083413421.chn",
+      "title": "Dự báo nợ xấu ngân hàng trong thời gian tới",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Theo Mirae Asset, nợ xấu hình thành mới tại các ngân hàng niêm yết ước khoảng 70.000 tỷ đồng trong quý III/2026, trong khi tỷ lệ bao phủ nợ xấu lùi về 74,5%, mức thấp nhất kể từ quý III/2022. Dù vậy, ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "3fde556cc869a6aa": {
+      "url": "https://cafef.vn/tu-van-tai-chinh-daiichi-life-kien-dinh-vun-dap-niem-tin-188261218211307787.chn",
+      "title": "Tư vấn tài chính Daiichi Life: Kiên định vun đắp niềm tin",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "lead": "Trong nghề tư vấn bảo hiểm nhân thọ, niềm tin không chỉ được xây dựng từ năng lực chuyên môn của người Tư vấn Tài chính, mà còn từ sự tận tâm đồng hành, chính trực trong từng lời tư vấn và tinh thần k",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "81ae929e2cc3a598": {
+      "url": "https://cafef.vn/khoi-cong-khu-cong-nghiep-yen-son-von-dau-tu-hon-2100-ty-dong-o-bac-ninh-188261219172629576.chn",
+      "title": "Khởi công Khu công nghiệp Yên Sơn vốn đầu tư hơn 2.100 tỷ đồng ở Bắc Ninh",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Ngày 19/12, Taseco Land chính thức khởi công Khu công nghiệp (KCN) Taseco Yên Sơn tại xã Bắc Lũng, thành phố Bắc Ninh. Dự án có quy mô hơn 154 ha, tổng vốn đầu tư hơn 2.157 tỷ đồng.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "532a68ce2dbbbc98": {
+      "url": "https://cafef.vn/thai-nguyen-khoi-cong-3-du-an-hon-3000-ty-dong-188261219160357658.chn",
+      "title": "Thái Nguyên khởi công 3 dự án hơn 3.000 tỷ đồng",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "TPO - Sáng 19/12, tỉnh Thái Nguyên đã đồng loạt khởi công 3 dự án, với tổng mức đầu tư hơn 3.000 tỷ đồng.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d42c17181c0e6e69": {
+      "url": "https://cafef.vn/lan-dau-tien-viet-nam-dieu-hanh-hon-1-trieu-chuyen-bay-188261219154558717.chn",
+      "title": "Lần đầu tiên Việt Nam điều hành hơn 1 triệu chuyến bay",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "2026 là năm đầu tiên trong lịch sử Việt Nam điều hành hơn 1 triệu chuyến bay, trong đó có gần 996.000 chuyến bay thương mại, gần 350 chuyến bay chuyên cơ...",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "48f0cad893eb558e": {
+      "url": "https://cafef.vn/ha-noi-tiep-tuc-dua-57-xe-buyt-dien-thay-the-xe-xang-tren-6-tuyen-188261219160906158.chn",
+      "title": "Hà Nội tiếp tục đưa 57 xe buýt điện thay thế xe xăng trên 6 tuyến",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Hà Nội đưa 57 xe buýt điện sức chứa 30 chỗ vào hoạt động, thay thế phương tiện diesel, góp phần xây dựng hình ảnh xe buýt Thủ đô văn minh, thân thiện với môi trường.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "d1b5dea92a8c1744": {
+      "url": "https://cafef.vn/cong-an-tp-ha-noi-khoi-cong-xay-dung-17-tru-so-lam-viec-cap-xa-188261219154322489.chn",
+      "title": "Công an TP Hà Nội khởi công xây dựng 17 trụ sở làm việc cấp xã",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Sáng 19/12, Công an TP Hà Nội tổ chức lễ khởi công 17 dự án đầu tư xây dựng trụ sở làm việc công an cấp xã.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "31ef1bc75ed4d1ec": {
+      "url": "https://cafef.vn/can-cu-xac-dinh-thue-gtgt-dau-vao-duoc-khau-tru-188261219151659074.chn",
+      "title": "Căn cứ xác định thuế GTGT đầu vào được khấu trừ",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Năm 2018, công ty bà Nguyễn Thị Hương (Hà Nội) triển khai dự án \"Nhà máy sản xuất hạt giống chất lượng cao\" tại khu công nghiệp. Công ty đã đầu tư hạ tầng gồm đất và xây dựng một số hạng mục như nhà b",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "61be8d06bbc530c9": {
+      "url": "https://cafef.vn/ket-qua-lay-y-kien-ve-de-an-khu-kinh-te-dac-biet-long-thanh-188261219132626381.chn",
+      "title": "Kết quả lấy ý kiến về đề án Khu kinh tế đặc biệt Long Thành",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "TP. Đồng Nai ghi nhận 94,92% cử tri đại diện hộ gia đình đồng ý với đề án thành lập đơn vị hành chính gắn với việc hình thành Khu kinh tế đặc biệt Long Thành và điều chỉnh địa giới một số đơn vị hành ",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "9a3b0c6d8bc1251b": {
+      "url": "https://cafef.vn/csgt-de-nghi-216-chu-xe-trong-danh-sach-nhanh-chong-nop-phat-nguoi-theo-nghi-dinh-168-188261219133400735.chn",
+      "title": "CSGT đề nghị 216 chủ xe trong danh sách nhanh chóng nộp phạt nguội theo Nghị định 168",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Phòng CSGT công an tỉnh đề nghị người vi phạm tra cứu thông tin và nhanh chóng liên hệ để nộp phạt nguội theo quy định.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "045a3cf59177698c": {
+      "url": "https://cafef.vn/tai-xe-xe-may-cong-nghe-chay-200km-ngay-thu-nhap-chi-87-trieu-thang-188261219132724302.chn",
+      "title": "Tài xế xe máy công nghệ chạy 200km/ngày, thu nhập chỉ 8,7 triệu/tháng",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Tài xế công nghệ có tần suất di chuyển đặc biệt cao với quãng đường trung bình từ 80-120 km/ngày, thậm chí 180-200 km/ngày. Tuy nhiên, sau khấu trừ, thu nhập thực tế chỉ đạt khoảng 8,7 triệu đồng/thán",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "920780ff2eb1bf15": {
+      "url": "https://cafef.vn/hon-12-ty-tan-hang-hoa-qua-cang-bien-nam-2026-duy-tri-tang-truong-hai-con-so-188261219105012005.chn",
+      "title": "Hơn 1,2 tỷ tấn hàng hóa qua cảng biển năm 2026, duy trì tăng trưởng hai con số",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Với nền tảng thể chế đang được hoàn thiện, quy hoạch từng bước đồng bộ và nguồn lực đầu tư hạ tầng được tăng cường, năm 2027 được kỳ vọng sẽ mở ra giai đoạn phát triển mới, trong đó vận tải hàng hải v",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "2cec02d5bf66b50f": {
+      "url": "https://cafef.vn/cuc-hai-quan-ly-giai-de-xuat-giam-manh-nguong-mien-thue-hang-nhap-khau-gia-tri-nho-tu-1000000-dong-xuong-100000-dong-188261219104232077.chn",
+      "title": "Cục Hải quan lý giải đề xuất giảm mạnh ngưỡng miễn thuế hàng nhập khẩu giá trị nhỏ từ 1.000.000 đồng xuống 100.000 đồng",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Cục Hải quan lý giải việc đề xuất giảm ngưỡng miễn thuế nhập khẩu xuống 100.000 đồng nhằm bảo đảm cạnh tranh bình đẳng với hàng hóa trong nước.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "81519b970a32fb50": {
+      "url": "https://cafef.vn/truoc-ngay-31-12-2026-tat-ca-nguoi-dan-tham-gia-bhyt-nen-kiem-tra-ngay-thong-tin-sau-tren-vssid-vneid-188261219092822901.chn",
+      "title": "Trước ngày 31/12/2026, tất cả người dân tham gia BHYT nên kiểm tra ngay thông tin sau trên VssID, VNeID",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Người lao động nên chủ động kiểm tra thông tin này để tránh nguy cơ gián đoạn quyền lợi khám, chữa bệnh bảo hiểm y tế (BHYT) khi bước sang năm 2027.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "94bc329cfdc5e707": {
+      "url": "https://cafef.vn/trien-khai-cai-cach-tien-luong-tien-thuong-da-dang-chinh-sach-dai-ngo-can-bo-cong-chuc-vien-chuc-18826121909402156.chn",
+      "title": "Triển khai cải cách tiền lương, tiền thưởng; đa dạng chính sách đãi ngộ cán bộ, công chức, viên chức",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Năm 2027, UBND TP Bắc Ninh sẽ triển khai cải cách chính sách tiền lương, tiền thưởng; đa dạng chính sách đãi ngộ đối với cán bộ, công chức, viên chức...",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "55dbbec27069abfd": {
+      "url": "https://cafef.vn/mot-tinh-mien-nui-thu-hut-loat-ong-lon-tt-viettel-post-trung-nam-den-nghien-cuu-dau-tu-rieng-du-an-cua-tt-co-quy-mo-42500-ty-dong-188261219083624868.chn",
+      "title": "Một tỉnh miền núi thu hút loạt 'ông lớn' T&T, Viettel Post, Trung Nam… đến nghiên cứu, đầu tư: Riêng dự án của T&T có quy mô 42.500 tỷ đồng",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Tỉnh Lạng Sơn đã trao quyết định chấp thuận chủ trương đầu tư, giấy chứng nhận đăng ký đầu tư và ký kết thỏa thuận hợp tác, biên bản ghi nhớ với các tập đoàn, nhà đầu tư trong và ngoài nước, có tổng v",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "f7a45dd6a233e56f": {
+      "url": "https://cafef.vn/thu-phi-vao-khu-vuc-un-tac-nguoi-dan-can-mot-lua-chon-khac-18826121908380743.chn",
+      "title": "Thu phí vào khu vực ùn tắc: Người dân cần một lựa chọn khác",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "lead": "Thêm một khoản phí có thể khiến người dân cân nhắc lại hành trình di chuyển. Nhưng với người phải vào trung tâm mỗi ngày để làm việc, đưa con đến trường hay mưu sinh, điều họ cần biết là không đi xe c",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "e897ef21c8fa4574": {
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "source": "TechCrunch",
+      "lead": "The dire wolf story is coming apart.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    },
+    "140814c9fd1e2a71": {
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch",
+      "lead": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "sent_at": "2026-12-19T17:45:08+07:00"
+    }
   }
 }
