@@ -1,10 +1,678 @@
 {
   "last_sent": "2026-12-24T19:25:32+07:00",
-  "items": [],
+  "items": [
+    {
+      "title": "Khởi tố 4 giám đốc doanh nghiệp",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rZG1uVTY4VXJ1WEVTc0F1NXE4Vmg3U1Z6aXFQUTMtd1A2amgxclJPQXhIVmg3dXplMUV2RUdjV0p0U290ZE9pREthSU4xMlZuTGltaWNJNGlWcEZ0UlJOOUlzR3hnQ001bjFoQ0RTM2pmTjBnanc?oc=5",
+      "summary": "Khởi tố 4 giám đốc doanh nghiệp Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-23T14:42:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Bơm hơn 2 triệu m3 cát, đánh chìm 23 khối bê tông nặng 22.000 tấn xuống đáy biển để xây đảo nhân tạo, vốn đầu tư 195.000 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcm9NbTA0NmRXMHczZUJrSVRZZ2YyWHlxRnVBYkhod05sZktZTVBtd0dqbjVVSmNGT2tqNUhwbHJKcXZGZzE0MEtybGw3SFMzOHRwMXdKUHE2QXVfM0o5RndzV0ZPamctWTVhQy1iNXJQY09oOWFOcnRwX3ZzLXozRXlpWVJ1Q0pNSTJONTRDZkd4b0hPUUo4Q3lXamJSM1B0Wjg3S21OTFctSHlMTnQ4Skd2WEl6d0l6U0REZ0ZBUklKT0xuWnJLcVFwWm9va011RHl6ZkNpazA1R2RZVkFvQk9nN3doRTBKME5QU3V3SXlCcGNZ?oc=5",
+      "summary": "Bơm hơn 2 triệu m3 cát, đánh chìm 23 khối bê tông nặng 22.000 tấn xuống đáy biển để xây đảo nhân tạo, vốn đầu tư 195.000 tỷ đồng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T08:29:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Cổ phiếu Nvidia bật tăng sau tin vui từ Nhà Trắng",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWk40TmRwd0dOODBBUzNVcWVGc0VLX3hWa0R1SGdLRDIyLUtVUUpudDZBQm9lbGxCZDdiN01ScWVyNWJzZVl0MlEwTGY4SURGbVh2TENUZjM3LWQwWlJNMXVpb25YTDJTM3JJRnVmRDViOUJSWnhzVHUxMGw5Q1psN1NzcWFxSHJBY2JNMW1n?oc=5",
+      "summary": "Cổ phiếu Nvidia bật tăng sau tin vui từ Nhà Trắng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T10:42:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Viglacera sắp mở bán hơn 2.600 căn nhà ở xã hội tại Hà Nội, giá gần 30 triệu đồng/m2",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZm5zSUg5aldrQ0djX2doTHM0VEhPTEJneUtTRGZtc0cxSkVaci1yaWhZSWxfN2UxZ2JmYlVpUWJMemJtNm9uSTZSWi1Ldjk2MFZUOFJQV200Um9aeE5PLXFsS2FiZTRvcE1ocVd5YWhpcUhhUS1VMG5yNUtwcHJHUEhtaU5ZWkswaVFrMUlqWnBWVnhfMTNQNnhHN0liT3ZhSDg2YkdBaF8xZmNXY0JtZEM1ajNXUWhhNUt3?oc=5",
+      "summary": "Viglacera sắp mở bán hơn 2.600 căn nhà ở xã hội tại Hà Nội, giá gần 30 triệu đồng/m2 Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T08:05:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Sững sờ trước siêu kỳ quan 1.500 năm tuổi ở Trung Quốc: Gần 110.000 pho tượng, pho cao nhất bằng tòa nhà 5 tầng, tốn hơn 800.000 ngày công để xây dựng",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMEozaVFOcDB3My1fT2ZUM0oyckdLOWhDNWxjbDFlaHJyRmZhT1hUT2JURW1aTm55Zm5Kc3U3eXRvd0FaamxkRDFlZlVkT3VqeGNUVGFNMjNTM2pzaHRXNlRTLWx3elczNjh0TlZ1WGhMdmFlX0lVYnBlcGJBdVBXVWdDVEZKSmRnVDVmR2JCRThOOW1uYUZXNk1UTG5hQzdsU3pUc0J4a0JDVmNIQUJkTldNY0dHMUE3UjZUSmhKekJGZXlGSV8tdTVudk9sUVpMTlV1bnQ0ZFRtV2NBMzVXTm9tZGdWOEdhdlFOc0FHTWhOdFViVlNURnpqZzJudldrSkRqMERORTY1UnpOc3lpUA?oc=5",
+      "summary": "Sững sờ trước siêu kỳ quan 1.500 năm tuổi ở Trung Quốc: Gần 110.000 pho tượng, pho cao nhất bằng tòa nhà 5 tầng, tốn hơn 800.000 ngày công để xây dựng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T14:09:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Vietcombank khởi công trụ sở, Chủ tịch Nguyễn Thanh Tùng nhấn mạnh về giai đoạn phát triển mới",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdmJMTHJtaUhjUFFlUks2b3ltdG9SU2RuRG5xV2NzSFVzTzJuaTlhS1lja01MNWx4NThpY19EZmFLaGJYVjBRZEZXek54MEI0a3lZcHM2ejdoREFHeFk2UGgzSU9KNmluY2VKYUlnRTlJeWFoNW1DamM4VW5sTWpIeEJXOWE5b0prNXlQNjY5bHlaR2dsaWV5QlppX1NMSU5sSW5VcTRPeDNUekVQQU5FVWl6cmV2YkRuVkFXXzJ0blV4aXVfNU5obA?oc=5",
+      "summary": "Vietcombank khởi công trụ sở, Chủ tịch Nguyễn Thanh Tùng nhấn mạnh về giai đoạn phát triển mới Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T10:22:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "TS. Nguyễn Trí Hiếu: Tăng thuế VAT lên 10% từ năm 2027 là quá sớm",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORldBRlhTM3A0T3VrOVhxVXdfRFo2YXg3UDdadDVBOWFiM2Rya1A2Y3gzdWRNYmplVmp2RTVUbWRXaXNGUzJRSmNWS2ltTFdTTW4zdTlIV0FIekU4aG9CeW15X2g5a014Y21ac0M3WWZuUXFiTm1rVUZhdGVOX2xTZUJ3V0hHY3Z3aDNyR3QyVy00M3ZLWElEQmlZVk9kU0E?oc=5",
+      "summary": "TS. Nguyễn Trí Hiếu: Tăng thuế VAT lên 10% từ năm 2027 là quá sớm Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-24T07:51:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T23:09:22",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Business is booming in the year-round Christmas town",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T22:35:24",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T16:34:28",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T13:15:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T16:44:04",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-18T03:58:03",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T15:09:51",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T08:56:23",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T03:52:12",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T00:01:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-14T11:07:32",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-14T14:21:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T14:30:01",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T19:40:59",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-23T15:55:45",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-22T01:08:17",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-16T22:11:21",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-16T23:48:39",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "url": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-16T22:44:02",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Một năm mòn mỏi chờ sàn crypto trong nước",
+      "url": "https://vnexpress.net/mot-nam-mon-moi-cho-san-crypto-trong-nuoc-5159731.html",
+      "summary": "Nhà đầu tư tiền số thu hẹp giao dịch, ngại đưa vốn lớn vào thị trường sau hơn một năm chờ các sàn giao dịch nội địa được cấp phép.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T22:00:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Bốn bài toán đau đầu của các ngân hàng trung ương năm 2027",
+      "url": "https://vnexpress.net/bon-bai-toan-dau-dau-cua-cac-ngan-hang-trung-uong-nam-2027-5159746.html",
+      "summary": "Lạm phát, rủi ro kinh tế và an ninh từ AI, sức ép chính trị phải nới lỏng tiền tệ đặt bài toán cho các ngân hàng trung ương năm 2027.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T21:00:26",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "6 câu hỏi giúp bạn đánh giá đầu tư cả năm",
+      "url": "https://vnexpress.net/6-cau-hoi-giup-ban-danh-gia-dau-tu-ca-nam-5159615.html",
+      "summary": "Cuối năm là dịp nhìn lại không chỉ khoản lãi, lỗ mà còn cả những quyết định, sai lầm và thói quen đầu tư cần thay đổi.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T20:40:59",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Phó thủ tướng yêu cầu đầu tư lưới truyền tải để tăng nhập điện cho miền Bắc",
+      "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-dau-tu-luoi-truyen-tai-de-tang-nhap-dien-cho-mien-bac-5159936.html",
+      "summary": "Bộ Công Thương được giao nghiên cứu triển khai ngay các công trình truyền tải để tăng khả năng nhập điện từ Lào, Trung Quốc, phục vụ miền Bắc năm 2027.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T17:03:17",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Thủ tướng: Không gây sức ép hạ lãi suất, đẩy mạnh tín dụng để tăng trưởng",
+      "url": "https://vnexpress.net/thu-tuong-khong-gay-suc-ep-ha-lai-suat-day-manh-tin-dung-de-tang-truong-5159933.html",
+      "summary": "Thủ tướng Lê Minh Hưng cho biết Chính phủ không gây sức ép buộc ngân hàng hạ lãi suất, tăng tín dụng để phục vụ tăng trưởng, nhưng yêu cầu chủ động dẫn dắt thị trường.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T16:20:27",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Đề xuất cấm dùng nhựa một lần tại quán cà phê, hàng ăn từ cuối năm 2030",
+      "url": "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
+      "summary": "Ống hút, thìa, bát, đĩa nhựa… dùng một lần được đề xuất dừng sử dụng tại chỗ ở các cơ sở F&B, từ 31/12/2030, thay vì hạn chế sản xuất và nhập khẩu.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T14:51:14",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Hộ doanh thu vượt 3 tỷ đồng chưa phải đổi cách tính thuế ngay năm nay",
+      "url": "https://vnexpress.net/ho-doanh-thu-vuot-3-ty-dong-chua-phai-doi-cach-tinh-thue-ngay-nam-nay-5159886.html",
+      "summary": "Hộ kinh doanh đã chọn tính thuế thu nhập cá nhân theo doanh thu từ đầu năm 2026 được tiếp tục áp dụng đến hết năm, kể cả khi doanh thu thực tế vượt 3 tỷ đồng.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T14:29:37",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
+      "url": "https://cafef.vn/cong-ty-quan-ly-quy-chung-khoan-viet-nam-dung-ai-thay-the-100-nhan-su-mot-vi-tri-188261225000337504.chn",
+      "summary": "Từng làm việc trong đội ngũ đầu tư khoảng 15 người, trong đó có tới 12 nhân sự chuyên nghiên cứu, phân tích, ông Nguyễn Minh Hạnh tiết lộ một thực tế hoàn toàn khác tại công ty quản lý quỹ do mình điều hành hiện nay.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:03:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Chuyên gia: \"Có một cách duy nhất để không bao giờ thua lỗ trên thị trường chứng khoán\"",
+      "url": "https://cafef.vn/chuyen-gia-co-mot-cach-duy-nhat-de-khong-bao-gio-thua-lo-tren-thi-truong-chung-khoan-188261224222842962.chn",
+      "summary": "Ngay cả huyền thoại đầu tư Warren Buffett cũng từng phải trả giá hàng trăm triệu USD cho những quyết định sai lầm. Theo ông Vicente Nguyen, Giám đốc đầu tư AFC Vietnam Fund, điều quan trọng không phải là tìm cách tránh mọi khoản thua lỗ, mà là học cách đối diện với chúng.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:03:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Cổ phiếu giảm 50% chưa chắc đã hấp dẫn, vì sao?",
+      "url": "https://cafef.vn/co-phieu-giam-50-chua-chac-da-hap-dan-vi-sao-188261224221757264.chn",
+      "summary": "Phó Tổng Giám đốc Chứng khoán DNSE cho rằng mức độ hấp dẫn của cổ phiếu trong mắt nhà đầu tư còn phụ thuộc vào trạng thái thị trường, thanh khoản và mặt bằng lãi suất.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:02:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Cổ phiếu rơi xuống đáy 6 năm, Chủ tịch Nam Long (NLG) cùng 3 lãnh đạo đăng ký mua 1,35 triệu cổ phiếu",
+      "url": "https://cafef.vn/co-phieu-roi-xuong-day-6-nam-chu-tich-nam-long-nlg-cung-3-lanh-dao-dang-ky-mua-135-trieu-co-phieu-188261224212052211.chn",
+      "summary": "Trong bối cảnh cổ phiếu NLG giảm hơn 29% kể từ giữa tháng 11 và rơi xuống vùng giá thấp nhất kể từ năm 2020, Chủ tịch HĐQT Nguyễn Xuân Quang cùng 3 lãnh đạo Nam Long đăng ký mua tổng cộng 1,35 triệu cổ phiếu.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:32:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Đầu tư và Phát triển Bất động sản Phát Đạt mua lại trước hạn 9.000 tỷ đồng trái phiếu",
+      "url": "https://cafef.vn/dau-tu-va-phat-trien-bat-dong-san-phat-dat-mua-lai-truoc-han-9000-ty-dong-trai-phieu-188261224212140725.chn",
+      "summary": "Đầu tư và Phát triển Bất động sản Phát Đạt vừa hoàn tất mua lại trước hạn 2 lô trái phiếu mã PDA12501 và PDA12602 có tổng giá trị phát hành 9.000 tỷ đồng.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:24:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
+      "url": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
+      "summary": "Bà Trương Thị Thanh Trúc đã bán ra tổng cộng 12,3 triệu cổ phiếu BMS trong 2 phiên 15 và 17/12/2026.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:23:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Chứng khoán đỏ lửa, nhà đầu tư ‘mất’ quà Giáng sinh",
+      "url": "https://cafef.vn/chung-khoan-do-lua-nha-dau-tu-mat-qua-giang-sinh-188261224212220966.chn",
+      "summary": "Thị trường chứng khoán hôm nay (24/12) giao dịch ảm đạm, VN-Index bốc hơi hơn 34 điểm, xuyên thủng mốc 1.600 điểm và rơi xuống mức thấp nhất 17 tháng. Hàng trăm cổ phiếu giảm giá, nhiều nhà đầu tư tiếp tục chứng kiến tài khoản hao hụt mạnh.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:22:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Chân dung chuyên viên tín dụng vừa trở thành nữ Chủ tịch 8x của LPBank: 22 năm làm qua 3 ngân hàng",
+      "url": "https://cafef.vn/chan-dung-chuyen-vien-tin-dung-vua-tro-thanh-nu-chu-tich-8x-cua-lpbank-22-nam-lam-qua-3-ngan-hang-188261224211855662.chn",
+      "summary": "Bắt đầu sự nghiệp ngân hàng ở tuổi 23, bà Dương Hoài Liên đã trải qua 2 ngân hàng gồm VIB, Sacombank từ vị trí nhân viên đến quản lý cấp trung trước khi gia nhập LPBank.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:20:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Soi biệt thự \"Ngày tận thế\" 30 triệu USD của Sam Altman: Cha đẻ ChatGPT đang chuẩn bị cho kịch bản diệt vong do AI?",
+      "url": "https://cafef.vn/soi-biet-thu-ngay-tan-the-30-trieu-usd-cua-sam-altman-cha-de-chatgpt-dang-chuan-bi-cho-kich-ban-diet-vong-do-ai-188261224200150016.chn",
+      "summary": "Hồ sơ xây dựng và ảnh chụp trên không hé lộ tổ hợp nghỉ dưỡng trị giá 30 triệu USD của Sam Altman đang được gia cố với nguồn điện khổng lồ và nghi vấn hầm trú ẩn.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:20:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Chuyên gia Mỹ: Nhiều doanh nghiệp Đức muốn tự sửa đường ống công suất 110 tỷ m3, nối lại nhập khẩu khí đốt từ Nga",
+      "url": "https://cafef.vn/chuyen-gia-my-nhieu-doanh-nghiep-duc-muon-tu-sua-duong-ong-cong-suat-110-ty-m3-noi-lai-nhap-khau-khi-dot-tu-nga-188261224232713339.chn",
+      "summary": "Nhiều doanh nghiệp công nghiệp Đức mong muốn Berlin đạt được thỏa thuận với Moscow để nối lại hoạt động nhập khẩu dầu khí giá rẻ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:12:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Thung lũng Silicon cũng mê tín: Nhân viên OpenAI và Meta thuê cả nhà chiêm tinh, thầy bói, phù thủy cầu tài lộc cho văn phòng?",
+      "url": "https://cafef.vn/thung-lung-silicon-cung-me-tin-nhan-vien-openai-va-meta-thue-ca-nha-chiem-tinh-thay-boi-phu-thuy-cau-tai-loc-cho-van-phong-188261224200023501.chn",
+      "summary": "Giữa kỷ nguyên AI đầy biến động, nhiều nhân sự tại OpenAI, Meta và loạt hãng công nghệ lớn đang tìm đến phù thủy, nhà ngoại cảm và chiêm tinh học để tìm điểm tựa.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T16:00:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Trung tâm huấn luyện robot rửa bát khiến dân công nghệ rùng mình vì giống như phim khoa học viễn tưởng",
+      "url": "https://cafef.vn/trung-tam-huan-luyen-robot-rua-bat-khien-dan-cong-nghe-rung-minh-vi-giong-nhu-phim-khoa-hoc-vien-tuong-188261224195834586.chn",
+      "summary": "Thay vì dạy từng con robot một cách thủ công, Figure AI vừa đưa 400 robot hình người vào một nhà kho tập huấn để chúng liên tục thử sai, chia sẻ dữ liệu sau mỗi 5 phút và cùng nhau tiến bộ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T15:22:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Coca-Cola từng khiến cả thế giới hiểu lầm về ông già Noel: Sự thật phía sau bộ đồ đỏ trắng là gì?",
+      "url": "https://cafef.vn/coca-cola-tung-khien-ca-the-gioi-hieu-lam-ve-ong-gia-noel-su-that-phia-sau-bo-do-do-trang-la-gi-188261224195706404.chn",
+      "summary": "Chiến dịch quảng cáo Giáng sinh của Coca-Cola góp phần định hình hình ảnh ông già Noel trong văn hóa đại chúng, nhưng bộ đồ đỏ trắng đã xuất hiện từ nhiều thập kỷ trước đó.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:52:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "'Không có chiếc áo này con sẽ không có bạn': Khi nỗi lo con bị lạc lõng tạo nên cơn sốt tiêu dùng gây tranh cãi nhất Hàn Quốc",
+      "url": "https://cafef.vn/khong-co-chiec-ao-nay-con-se-khong-co-ban-khi-noi-lo-con-bi-lac-long-tao-nen-con-sot-tieu-dung-gay-tranh-cai-nhat-han-quoc-188261224195531305.chn",
+      "summary": "Người ta thường mua đồ hiệu để nổi bật giữa đám đông. Nhưng đầu những năm 2010, nhiều phụ huynh Hàn Quốc chi hàng trăm USD cho một chiếc áo phao chỉ để con mình không trở thành người khác biệt.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:23:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Thiếu tướng Mikhailov Tư lệnh Sư đoàn 144 bị thương nặng sau đòn tấn công",
+      "url": "https://cafef.vn/thieu-tuong-mikhailov-tu-lenh-su-doan-144-bi-thuong-nang-sau-don-tan-cong-188261224194733924.chn",
+      "summary": "Thiếu tướng Dmitry Mikhailov - chỉ huy Sư đoàn Bộ binh Cơ giới 144 của Nga đã bị thương nặng ở vùng Donetsk, trong khi cấp phó của ông thiệt mạng.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:00:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Cha con 'vua rác' gốc Việt David Duong có thể đối mặt 90 năm tù",
+      "url": "https://cafef.vn/cha-con-vua-rac-goc-viet-david-duong-co-the-doi-mat-90-nam-tu-18826122419522948.chn",
+      "summary": "Bồi thẩm đoàn liên bang Mỹ kết tội doanh nhân gốc Việt David Duong cùng con trai Andy Duong và cựu Thị trưởng Oakland Sheng Thao trong vụ án liên quan đến các khoản tiền vận động chính trị, hợp đồng xử lý rác và dự án nhà ở.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T13:44:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Ông già Noel đang đến rồi đây!",
+      "url": "https://cafef.vn/ong-gia-noel-dang-den-roi-day-188261224195059089.chn",
+      "summary": "Ông già Noel năm nay có màn “chạy show” khắp thế giới với đủ cách xuất hiện độc lạ: lặn giữa thủy cung, đu dây trao quà, chạy bộ trên phố hay chinh phục những đỉnh núi cao.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T13:30:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Hợp đồng cực lớn mua 108 máy bay MS-21 đã được ký kết",
+      "url": "https://cafef.vn/hop-dong-cuc-lon-mua-108-may-bay-ms-21-da-duoc-ky-ket-188261224194430526.chn",
+      "summary": "Giám đốc điều hành của Hãng hàng không Aeroflot - ông Sergei Aleksandrovsky đã thông báo hoàn tất việc ký kết hợp đồng giao 108 máy bay chở khách MS-21 sản xuất trong nước.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T13:08:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "'Vụ ly hôn thế kỷ' tại Hàn Quốc khép lại với thỏa thuận 700 triệu USD",
+      "url": "https://cafef.vn/vu-ly-hon-the-ky-tai-han-quoc-khep-lai-voi-thoa-thuan-700-trieu-usd-188261224194213394.chn",
+      "summary": "Cuộc chiến ly hôn căng thẳng liên quan đến chủ tịch một trong những tập đoàn lớn nhất Hàn Quốc đã đến hồi kết sau khi tòa án tối cao nước này bác đơn kháng cáo của ông về thỏa thuận phân chia tài sản với vợ cũ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T12:41:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Hơn 10 triệu tỷ đồng tiền gửi của dân và thông điệp của Thủ tướng",
+      "url": "https://cafef.vn/hon-10-trieu-ty-dong-tien-gui-cua-dan-va-thong-diep-cua-thu-tuong-18826122506524388.chn",
+      "summary": "Với hơn 10 triệu tỷ đồng huy động từ dân cư, Thủ tướng Lê Minh Hưng nhấn mạnh ý nghĩa của việc giữ vững niềm tin của người dân vào hệ thống ngân hàng, đồng thời yêu cầu xử lý nghiêm tình trạng sở hữu chéo, thao túng trong hoạt động tín dụng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T23:52:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Bền bỉ những chuyến xe ngân hàng lưu động",
+      "url": "https://cafef.vn/ben-bi-nhung-chuyen-xe-ngan-hang-luu-dong-188261225064240235.chn",
+      "summary": "Giữa thời đại ngân hàng số ngày càng phát triển, tại nhiều vùng quê của Khánh Hòa, những chuyến xe giao dịch lưu động của Agribank vẫn bền bỉ lăn bánh. Hơn 8 năm qua, những chuyến xe ấy không chỉ đưa nguồn vốn tín dụng và các dịch vụ ngân hàng đến gần người dân, mà còn âm thầm góp sức phát triển kinh tế nông thôn, thúc đẩy tài chính toàn diện...",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T23:42:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Giá vàng miếng, vàng nhẫn trơn ngày 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-tron-ngay-25-12-tai-sjc-pnj-doji-bao-tin-manh-hai-va-bao-tin-minh-chau-188261225001812576.chn",
+      "summary": "Trước đó, kết phiên 24/12, giá bán vàng miếng phổ biến ở mức 135,5 triệu đồng/lượng, giá bán vàng nhẫn phổ biến ở mức 133,4 – 135,3 triệu đồng/lượng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T18:17:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Ba ngân hàng lớn sắp dùng gần 38.000 tỷ đồng để trả cổ tức",
+      "url": "https://cafef.vn/ba-ngan-hang-lon-sap-dung-gan-38000-ty-dong-de-tra-co-tuc-188261224223448761.chn",
+      "summary": "Trong khi Vietcombank và VietinBank dự kiến dành tổng cộng hơn 34.600 tỷ đồng lợi nhuận để chia cổ tức bằng cổ phiếu, SHB sẽ chi gần 3.200 tỷ đồng trả cổ tức bằng tiền mặt ngay trong tuần đầu tiên của năm 2027 và có kế hoạch chia 10% bằng cổ phiếu.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T17:34:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Từ 10/2/2027: Quỹ tín dụng nhân dân sẽ bị trừ điểm, hạ bậc xếp hạng trong những trường hợp nào?",
+      "url": "https://cafef.vn/tu-10-2-2027-quy-tin-dung-nhan-dan-se-bi-tru-diem-ha-bac-xep-hang-trong-nhung-truong-hop-nao-188261224201434988.chn",
+      "summary": "Theo quy định mới của Ngân hàng Nhà nước (NHNN), việc xếp hạng Quỹ tín dụng nhân dân (QTDND) không chỉ dựa trên các chỉ tiêu tài chính mà còn chú trọng mức độ tuân thủ pháp luật. Đáng chú ý, kết quả kiểm toán độc lập, tình trạng chậm khắc phục vi phạm và những dấu hiệu rủi ro trong hoạt động có thể khiến QTDND bị trừ điểm, hạ bậc hoặc giới hạn bậc xếp hạng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:14:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Thủ tướng: Điều hành chính sách tiền tệ không được đi theo sau thị trường",
+      "url": "https://cafef.vn/thu-tuong-dieu-hanh-chinh-sach-tien-te-khong-duoc-di-theo-sau-thi-truong-188261224200456785.chn",
+      "summary": "Chiều 24/12, tại Hà Nội, Thủ tướng Chính phủ Lê Minh Hưng dự và phát biểu tại Hội nghị tổng kết công tác năm 2026, triển khai nhiệm vụ năm 2027 ngành ngân hàng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T13:36:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Tuyến cao tốc gần 30.000 tỷ ở Việt Nam: Khoét 3 ngọn núi, bắc 93 cây cầu, chưa đầy 1 km lại có một cầu",
+      "url": "https://cafef.vn/tuyen-cao-toc-gan-30000-ty-o-viet-nam-khoet-3-ngon-nui-bac-93-cay-cau-chua-day-1-km-lai-co-mot-cau-188261224102609993.chn",
+      "summary": "Đây là những công trình có ý nghĩa chiến lược quốc gia.",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-24T14:40:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T22:32:42",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T16:38:02",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T16:01:28",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T15:40:17",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T15:00:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-24T13:45:26",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "source": "The Verge AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-24T18:00:00",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "source": "The Verge AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-24T13:08:03",
+      "first_seen": "2026-12-25T07:13:47+07:00"
+    }
+  ],
   "sent_slots": {
-    "2026-12-21": [
-      "noon"
-    ],
     "2026-12-22": [
       "noon"
     ],
