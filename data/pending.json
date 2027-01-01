@@ -1,10 +1,738 @@
 {
   "last_sent": "2026-12-31T20:04:17+07:00",
-  "items": [],
+  "items": [
+    {
+      "title": "Giá vàng hôm nay 01/01/2027: SJC, nhẫn 9999, thế giới",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFT3Bwc0Zma2RWelR2cHpIcm1ibkRNUGRmSUFiODJudjdSTnFaNWJ0Yno5T3J6ZFNkTlNpTjU5VVFLNjBrdVV5eTBtdzVPSGFS?oc=5",
+      "summary": "Giá vàng hôm nay 01/01/2027: SJC, nhẫn 9999, thế giới Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2023-09-28T19:28:21",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Hai bất động sản liên quan bà Trương Mỹ Lan trên tuyến đường đắt giá bậc nhất TP. HCM giảm còn gần 141 tỷ đồng",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbDlhSFNzc21sVDdQR29aTS1NYWtRb0pydHZKb1RWdjBuc3d2MENpZksxaENoLTIzT01vTnJoWlRGV1FxTnFjYkl3TGdIRU9Cc2NfSzVFakFsRnc3NjZvNGxROUgtdVA2LURDeFNXM3pMSXhDNUlsTHVaODQ5VzVVaktNVUpQTGt5UXV2VFZLS3E0Zng3LUZ0Y1MwT1BWd1NJZEhWdzBzWnVjRDVxV29seFdCbGlWTHU5cWRhSWQ0WG51eTNIbnBZZTVIOW5EZmV4SWJHSlJXX1dSLVk1Z0E?oc=5",
+      "summary": "Hai bất động sản liên quan bà Trương Mỹ Lan trên tuyến đường đắt giá bậc nhất TP. HCM giảm còn gần 141 tỷ đồng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T23:00:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "CEO hãng đồ hiệu gọi khách siêu giàu là 'những kẻ điên bị vắt sữa như bò', cổ phiếu xuống đáy 10 năm",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWkR5QzdOYWRFUTQ1dF9HdWxfdjVKVjdtV3NIdHlXYjBPTWlxY2hPUVE5WDQwbkxFcXFWRG91aEc5WEgtWXRjYVowMlVjZUY5YU5MZDkxZWxqanI0YVI5dmVYOWlUMkhrYnZTMzE1SmpVV3VESXowdThnQndwc3cxTDAySWRTVk5rOVBqTWFobEg3eHVhc3g2QjZLY2xraEVvSmVzMmpXcnI5OFR3YWgza0ZXTEtfQU1GTGhDX0gwdUlYREluaXA4NW52WGczZw?oc=5",
+      "summary": "CEO hãng đồ hiệu gọi khách siêu giàu là 'những kẻ điên bị vắt sữa như bò', cổ phiếu xuống đáy 10 năm Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T13:29:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Đằng sau kế hoạch chi 3.000 tỷ đồng lập ngân hàng con của loạt nhà băng",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXzBxX2NERmVlQkxxOEprT2RWb1FteEdxdnVnaEduRG9EdWdKTXVvMjl3UTh2QWduaFJlMTJUYVEtc1pWOGRNR3FjYnNNVWttb0FMMjIzM0lFU0V2Y3Z1bTQ5MWZXNHVwSlBzdzJ4LUNvbmxSU29tOFFJcEZNOGt1V0syS0pSbHV2SkdoSkt4aGVscEZfRmhiNGR1aE13WEQ1VzVVY3AyTTVrVEk?oc=5",
+      "summary": "Đằng sau kế hoạch chi 3.000 tỷ đồng lập ngân hàng con của loạt nhà băng Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T05:17:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Siêu tổ hợp cảng hơn 200.000 tỷ có sự tham gia của doanh nghiệp thuộc Vingroup được áp dụng cơ chế đặc thù",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVm9rV1gweUFpS0lxdGpLc1czYzNJT1h4WUFjZG1zTGpzb01PcDA0NFF5VVd4eVBkOHE4U3JBTUI5TFdpU0FmaUswVmhPRGJJTnJ5UnNmc0d1ejZ1NTRWYk91em1Kd1U3TEJ4UVBNN2ZweWoxVzRubnVidGowSEFTa3p5cnhVUFljRmJoMXNCOWNqamtsTTdkQTE5WVA4OFRpcHpkQ05CaHRsbk96bklLaGNHeWhELTVqMXBrb3VPcU92RHhxVlhFRmYxUTVVXzZSYi1kNDFLTjk0dw?oc=5",
+      "summary": "Siêu tổ hợp cảng hơn 200.000 tỷ có sự tham gia của doanh nghiệp thuộc Vingroup được áp dụng cơ chế đặc thù Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T03:30:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Ba dấu mốc nâng tầm thị trường tài chính Việt Nam năm 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVElZQlFGeW5pVkhMdjViLXdsc3RrVlV1RVhkRTljVmhQbTJpSlRaTHRYLWxhUmxSdGlhN2IzblA5V2I5ekI5NFdMbHNrT0NyM25DYVZRUThTLTNUbWlLMjN5SmFjY05mZGpOSTFqUjdiTHBsRmlrTUVJX1BNbUp5U21yczdPUmphZ0E5UmJhX3BvbjZTY3gzYWtR?oc=5",
+      "summary": "Ba dấu mốc nâng tầm thị trường tài chính Việt Nam năm 2026 Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T09:48:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Kinh tế tăng trưởng mạnh, chuyên gia cảnh báo một điểm nghẽn lớn trước năm 2027",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZlNib3kzbkNUcUlfRUZXdzczZm9QQkxkbjJSYmJrWkp6UUIzUGgwVjlNbVc5T2xDc0dzR0ZEZ2k4VUpySWdYNEtIOFg2aWtpb21PTzUtVHE1eXI3bFVCMWlHalJ2bkNwNDRqZ0o0UkNuOURLOTJZTTQ2cGNKXzRFZHNCZU9BeHZHYWVaWmpuek9POUs5VnVQbFotcHdvLTNTTjVDczF4UHRYOFVkbjRSRUpMSE8?oc=5",
+      "summary": "Kinh tế tăng trưởng mạnh, chuyên gia cảnh báo một điểm nghẽn lớn trước năm 2027 Người Quan Sát",
+      "source": "Người Quan Sát",
+      "category": "vietnam",
+      "category_label": "🇻🇳 Việt Nam",
+      "published": "2026-12-31T14:54:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T23:22:08",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T21:18:13",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "summary": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T17:02:05",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T17:45:33",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T16:20:58",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T17:37:44",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T18:06:35",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Nike: Just buy it — for less, says Mike Khouw",
+      "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+      "summary": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T13:28:05",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "source": "CNBC Top News",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T19:29:07",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-28T03:51:54",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-23T15:16:06",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-18T03:58:03",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T15:09:51",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T08:56:23",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T03:52:12",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T00:01:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "summary": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "source": "CNBC Economy",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-14T11:07:32",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-28T17:31:11",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-28T14:33:25",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-24T16:34:28",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "source": "CNBC Finance",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-17T14:30:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Mỹ tăng thuế nhập khẩu ôtô từ Canada lên 35%",
+      "url": "https://vnexpress.net/my-tang-thue-nhap-khau-oto-tu-canada-len-35-5162519.html",
+      "summary": "Tổng thống Mỹ Donald Trump vừa nâng thuế nhập khẩu ôtô và linh kiện từ Canada lên 35%, cao hơn 10% so với trước đây.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2027-01-01T00:16:43",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Năm người Việt bận tâm về giá cả",
+      "url": "https://vnexpress.net/nam-nguoi-viet-ban-tam-ve-gia-ca-5162281.html",
+      "summary": "Từ thịt rau đến từng bịch tã sữa, những biến động giá trở thành mối bận tâm chính của nhiều hộ gia đình Việt năm 2026.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2027-01-01T00:06:26",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Ngành tài chính châu Á đối phó tin tặc bằng giao dịch thủ công",
+      "url": "https://vnexpress.net/nganh-tai-chinh-chau-a-doi-pho-tin-tac-bang-giao-dich-thu-cong-5162429.html",
+      "summary": "Trước làn sóng tấn công mạng bằng AI, một số tổ chức tài chính châu Á hạn chế dịch vụ số, quay lại giao dịch qua điện thoại, ký tay.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T23:32:58",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Kinh doanh nhà hàng ở Mỹ gặp khó",
+      "url": "https://vnexpress.net/kinh-doanh-nha-hang-o-my-gap-kho-5162379.html",
+      "summary": "Lãi vay, chi phí đầu vào tăng cao trong khi thực khách thắt chặt chi tiêu khiến số vụ nộp đơn phá sản nhà hàng tại Mỹ nhiều kỷ lục từ 2018.",
+      "source": "VnExpress Kinh doanh",
+      "category": "kinh_te",
+      "category_label": "💰 Kinh tế / Tài chính",
+      "published": "2026-12-31T23:20:50",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Dự báo bất ngờ về chứng khoán",
+      "url": "https://cafef.vn/du-bao-bat-ngo-ve-chung-khoan-188270101062044792.chn",
+      "summary": "VinaCapital khẳng định, xu hướng đầu tư từ trên xuống đối với chứng khoán Việt Nam trong năm tới là khá rõ ràng. Dự kiến, VN-Index sẽ tăng khoảng 10-13% trong năm 2027, tương đồng với tăng trưởng lợi nhuận, thị trường có thể diễn biến tích cực hơn nếu mặt bằng định giá được nâng lên.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:35:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Ngày 1/1, người có tài khoản chứng khoán tại các công ty sau cần đặc biệt lưu ý",
+      "url": "https://cafef.vn/ngay-1-1-nguoi-co-tai-khoan-chung-khoan-tai-cac-cong-ty-sau-can-dac-biet-luu-y-188270101002523231.chn",
+      "summary": "Nhà đầu tư cần lưu ý thời điểm dịch vụ rút tiền hoạt động trở lại cũng như lịch nhận tiền bán cổ phiếu trong những phiên giao dịch cuối cùng của năm 2026.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:25:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Dưới lòng đất một tỉnh miền Bắc có gần 20 tỷ lít nước nóng, nhiệt độ lên tới 53 độ C, đủ đổ đầy gần 8.000 bể bơi Olympic: Doanh nghiệp khai thác sắp lên sàn",
+      "url": "https://cafef.vn/duoi-long-dat-mot-tinh-mien-bac-co-gan-20-ty-lit-nuoc-nong-nhiet-do-len-toi-53-do-c-du-do-day-gan-8000-be-boi-olympic-doanh-nghiep-khai-thac-sap-len-san-188270101002449168.chn",
+      "summary": "Doanh nghiệp được cấp phép khai thác tối đa 704.000 lít nước khoáng nóng mỗi ngày đêm tại Phú Thọ. Đứng sau công ty là nhóm cổ đông có mối liên hệ mật thiết với Tập đoàn Onsen Fuji.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T23:24:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Hai năm liên tiếp, một ông lớn ngành dược Việt Nam thay người điều hành đúng ngày 1/1",
+      "url": "https://cafef.vn/hai-nam-lien-tiep-mot-ong-lon-nganh-duoc-viet-nam-thay-nguoi-dieu-hanh-dung-ngay-1-1-188261231235332999.chn",
+      "summary": "Cách đây đúng một năm, doanh nghiệp này cũng thực hiện một cuộc chuyển giao quyền điều hành giữa hai lãnh đạo người Nhật Bản.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:10:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Một biến số tăng thêm 10 USD có thể khiến lợi nhuận Hòa Phát của tỷ phú Trần Đình Long hụt hơn 2.600 tỷ đồng",
+      "url": "https://cafef.vn/mot-bien-so-tang-them-10-usd-co-the-khien-loi-nhuan-hoa-phat-cua-ty-phu-tran-dinh-long-hut-hon-2600-ty-dong-188261231233827753.chn",
+      "summary": "Trong kịch bản bất lợi được công ty chứng khoán đưa ra, lợi nhuận của Hòa Phát năm 2027 có thể giảm tới 71%, xuống còn khoảng 9.000 tỷ đồng.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:06:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Điện Máy Xanh ước lãi 10.500 tỷ đồng năm 2026, tăng hơn 70% so với năm trước",
+      "url": "https://cafef.vn/dien-may-xanh-uoc-lai-10500-ty-dong-nam-2026-tang-hon-70-so-voi-nam-truoc-188261231231126527.chn",
+      "summary": "Bước sang năm 2027, Điện Máy Xanh đặt mục tiêu doanh thu 155.000 tỷ đồng và lợi nhuận sau thuế 12.600 tỷ đồng.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:04:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Từ hôm nay (1/1), Việt Nam áp dụng quy định mới về tài sản mã hóa, liên quan trực tiếp đến số dư và giao dịch của nhà đầu tư",
+      "url": "https://cafef.vn/tu-hom-nay-1-1-viet-nam-ap-dung-quy-dinh-moi-ve-tai-san-ma-hoa-lien-quan-truc-tiep-den-so-du-va-giao-dich-cua-nha-dau-tu-188261231235034004.chn",
+      "summary": "Một biểu mẫu báo cáo riêng dành cho tài sản mã hóa chính thức được áp dụng, chỉ ít ngày sau khi Việt Nam cấp phép cho sàn giao dịch tài sản mã hóa đầu tiên.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:02:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "CTCK dự báo bất ngờ về lợi nhuận BSR sau năm bứt tốc",
+      "url": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-bsr-sau-nam-but-toc-188261231225659195.chn",
+      "summary": "Sau một năm lợi nhuận bứt phá mạnh nhờ chênh lệch giá xăng dầu và dầu thô tăng cao, BSR được dự báo sẽ bước vào giai đoạn lợi nhuận hạ nhiệt.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:02:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "\"Đại gia\" phố núi bị phạt tiền",
+      "url": "https://cafef.vn/dai-gia-pho-nui-bi-phat-tien-188261231225745322.chn",
+      "summary": "Đức Long Gia Lai không gửi báo cáo tình hình sử dụng số tiền thu được từ việc phát hành trái phiếu được kiểm toán năm 2024.",
+      "source": "CafeF Chứng khoán",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:01:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Sau một năm 2026 đầy cực đoan, năm 2027 sẽ mang đến \"cú sốc nhiệt\" nào?",
+      "url": "https://cafef.vn/sau-mot-nam-2026-day-cuc-doan-nam-2027-se-mang-den-cu-soc-nhiet-nao-188270101075558602.chn",
+      "summary": "Thế giới đã trải qua một năm 2026 đầy biến động về khí hậu và nóng kỷ lục, vậy 2027 sẽ ra sao?",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T01:19:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Thế giới rực rỡ sắc màu chào đón năm mới 2027",
+      "url": "https://cafef.vn/the-gioi-ruc-ro-sac-mau-chao-don-nam-moi-2027-188270101072633924.chn",
+      "summary": "Nhiều quốc gia trên thế giới như New Zealand, Australia, Nhật Bản, Hàn Quốc và Trung Quốc tưng bừng tổ chức pháo hoa chào đón năm mới 2027.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:59:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Ông Putin và ông Tập Cận Bình trao nhau lời chúc mừng năm mới",
+      "url": "https://cafef.vn/ong-putin-va-ong-tap-can-binh-trao-nhau-loi-chuc-mung-nam-moi-188270101072433244.chn",
+      "summary": "Hôm nay (31/12), Chủ tịch Trung Quốc Tập Cận Bình đã trao đổi lời chúc mừng năm mới với Tổng thống Nga Vladimir Putin.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:39:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Phát hiện Trung Quốc đưa cỗ máy khổng lồ ra giữa biển, mỗi phần dài bằng toà nhà 41 tầng, chịu được gió bão cấp 17",
+      "url": "https://cafef.vn/phat-hien-trung-quoc-dua-co-may-khong-lo-ra-giua-bien-moi-phan-dai-bang-toa-nha-41-tang-chiu-duoc-gio-bao-cap-17-188261231151152968.chn",
+      "summary": "Tập đoàn Shanghai Electric Wind Power vừa hoàn thành chế tạo tuabin điện gió ngoài khơi công suất 25 MW tại nhà máy ở thành phố Sán Đầu, tỉnh Quảng Đông, đánh dấu bước tiến mới của Trung Quốc trong lĩnh vực sản xuất thiết bị năng lượng tái tạo công suất lớn.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:11:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Hàng chục chuyến bay 'du hành thời gian', cất cánh năm 2027 và hạ cánh năm 2026",
+      "url": "https://cafef.vn/hang-chuc-chuyen-bay-du-hanh-thoi-gian-cat-canh-nam-2027-va-ha-canh-nam-2026-18827010106251443.chn",
+      "summary": "Có ít nhất 37 chuyến bay - bao gồm 18 chuyến chở khách - được lên lịch cất cánh vào năm 2027 nhưng lại hạ cánh vào năm 2026. Đây là một hiện tượng thú vị thường thấy mỗi khi thế giới bước sang năm mới.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:10:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Một năm \"sóng gió\" đã qua, đây là 6 dự báo đáng chú ý về chứng khoán, AI và startup trong năm 2027 từ góc nhìn của \"lục địa già\"",
+      "url": "https://cafef.vn/mot-nam-song-gio-da-qua-day-la-6-du-bao-dang-chu-y-ve-chung-khoan-ai-va-startup-trong-nam-2027-tu-goc-nhin-cua-luc-dia-gia-188261231212708261.chn",
+      "summary": "Sau một năm 2026 đầy biến động với chiến sự, những thương vụ niêm yết kỷ lục và cú lao dốc của Bitcoin, giới đầu tư bước vào năm 2027 với nhiều câu hỏi lớn.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T17:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Khách khắp Hàn Quốc đồng loạt đặt gà rán nhưng nhắn “Xin đừng giao” và không nhận hàng, vợ chồng chủ quán đọc tin mà bật khóc",
+      "url": "https://cafef.vn/khach-khap-han-quoc-dong-loat-dat-ga-ran-nhung-nhan-xin-dung-giao-va-khong-nhan-hang-vo-chong-chu-quan-doc-tin-ma-bat-khoc-188261231210641518.chn",
+      "summary": "Từ một phần gà rán được trao đi miễn phí, một câu chuyện ấm lòng bất ngờ lan rộng, chạm đến trái tim của nhiều người xa lạ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T16:05:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Video lở tuyết kinh hoàng tại Ấn Độ, hàng chục người nghi thiệt mạng",
+      "url": "https://cafef.vn/video-lo-tuyet-kinh-hoang-tai-an-do-hang-chuc-nguoi-nghi-thiet-mang-188261231205732663.chn",
+      "summary": "Ngày 31/12, một quan chức cấp cao Ấn Độ cho biết khoảng 60 người có thể đã thiệt mạng trong trận lở tuyết xảy ra tại khu vực Kashmir.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T14:56:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Chốt năm 2026, Nga tạo bước nhảy vọt hiếm có trong lịch sử: Nắm công nghệ chỉ 8 nước sở hữu",
+      "url": "https://cafef.vn/chot-nam-2026-nga-tao-buoc-nhay-vot-hiem-co-trong-lich-su-nam-cong-nghe-chi-8-nuoc-so-huu-188261231185031403.chn",
+      "summary": "Nga vừa chốt năm 2026 bằng thành tựu xuất lần đầu tiên trong lịch sử nước mình.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T14:16:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Thuê 4 drone nhấc bổng quan tài 450kg lên đỉnh núi: Đám tang 62 triệu đồng gây tranh cãi tại Trung Quốc",
+      "url": "https://cafef.vn/thue-4-drone-nhac-bong-quan-tai-450kg-len-dinh-nui-dam-tang-62-trieu-dong-gay-tranh-cai-tai-trung-quoc-188261231185226255.chn",
+      "summary": "Một đám tang ở miền tây bắc Trung Quốc vừa thu hút sự chú ý của dư luận - khi thuê 4 chiếc drone chở hàng thay thế đội khiêng quan tài truyền thống, đưa chiếc quan tài nặng 450 kg lên khu mộ trên đỉnh núi.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T14:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Doanh số bán nhà èo uột, 'ông lớn' bất động sản tạm dừng thanh toán nợ nước ngoài hơn 12 tỷ USD",
+      "url": "https://cafef.vn/doanh-so-ban-nha-eo-uot-ong-lon-bat-dong-san-tam-dung-thanh-toan-no-nuoc-ngoai-hon-12-ty-usd-188261231194751618.chn",
+      "summary": "Doanh nghiệp tuyên bố sẽ tạm dừng thanh toán ít nhất 9 nghĩa vụ nợ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T13:47:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Xe du lịch lao xuống vực sâu, 23 người tử vong",
+      "url": "https://cafef.vn/xe-du-lich-lao-xuong-vuc-sau-23-nguoi-tu-vong-188261231184649037.chn",
+      "summary": "Ít nhất 23 người thiệt mạng và hàng chục người bị thương sau khi chiếc xe du lịch chở họ lao xuống vực sâu 50m ở Thổ Nhĩ Kỳ.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T13:35:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Nga củng cố vị thế toàn cầu với vai trò trung tâm của thế giới đa cực",
+      "url": "https://cafef.vn/nga-cung-co-vi-the-toan-cau-voi-vai-tro-trung-tam-cua-the-gioi-da-cuc-188261231184529317.chn",
+      "summary": "Theo báo cáo của Bộ Ngoại giao Nga, nước này đã củng cố vị thế của mình như một trong những trung tâm của thế giới đa cực trong năm 2026.",
+      "source": "CafeF Tài chính quốc tế",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T13:08:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "FlexCash: Giải pháp Quản lý kho quỹ tiền mặt toàn diện từ SOFTMART",
+      "url": "https://cafef.vn/flexcash-giai-phap-quan-ly-kho-quy-tien-mat-toan-dien-tu-softmart-18827010107573891.chn",
+      "summary": "SOFTMART là đơn vị cung cấp giải pháp phần mềm trong lĩnh vực tài chính, ngân hàng. Giải pháp Quản lý kho quỹ tiền mặt góp phần tối ưu, tự động hóa quy trình quản lý tiền mặt/ấn chỉ từ thụ động sang chủ động. Nâng cao hiệu quả vận hành, quản trị rủi ro mang lại giá trị thiết thực tới khách hàng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T01:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "VNPAY triển khai thanh toán QR xuyên biên giới trên Cổng thanh toán trực tuyến",
+      "url": "https://cafef.vn/vnpay-trien-khai-thanh-toan-qr-xuyen-bien-gioi-tren-cong-thanh-toan-truc-tuyen-188270101075428732.chn",
+      "summary": "Du khách quốc tế có thể sử dụng ứng dụng thanh toán quen thuộc tại quốc gia của họ để quét mã QR và thanh toán dịch vụ trực tuyến tại Việt Nam, từ đặt phòng, mua vé, đặt tour trước chuyến đi đến chi tiêu mua sắm trong thời gian lưu trú.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T01:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Giá vàng miếng, vàng nhẫn 9999 sáng ngày 1/1 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải",
+      "url": "https://cafef.vn/gia-vang-mieng-vang-nhan-9999-sang-ngay-1-1-tai-sjc-pnj-doji-bao-tin-minh-chau-bao-tin-manh-hai-188270101072702202.chn",
+      "summary": "Giá vàng trong nước sáng 1/1/2027 tiếp tục điều chỉnh nhẹ ở một số thương hiệu",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:26:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Kinh doanh bứt phá, “họ nhà HD” của tỉ phú Nguyễn Thị Phương Thảo lên kế hoạch đón mùa cổ tức tiền mặt từ 25% tới 55% – Một năm sung túc của hàng chục ngàn cổ đông",
+      "url": "https://cafef.vn/kinh-doanh-but-pha-ho-nha-hd-cua-ti-phu-nguyen-thi-phuong-thao-len-ke-hoach-don-mua-co-tuc-tien-mat-tu-25-toi-55-mot-nam-sung-tuc-cua-hang-chuc-ngan-co-dong-188261231213324074.chn",
+      "summary": "Tăng trưởng cao, hiệu quả sinh lời vượt trội và chính sách chia sẻ thành quả kinh doanh với cổ đông đang tạo nên sức hấp dẫn riêng của nhóm cổ phiếu “họ nhà HD”, mở ra những cơ hội đầu tư dài hạn trên thị trường chứng khoán Việt Nam.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T15:46:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "CA điều tra hàng loạt giao dịch trị giá hơn 1.000 tỷ đồng/tháng, bắt Lê Thị Mỹ Lệ SN 1995 và 8 người",
+      "url": "https://cafef.vn/ca-dieu-tra-hang-loat-giao-dich-tri-gia-hon-1000-ty-dong-thang-bat-le-thi-my-le-sn-1995-va-8-nguoi-188261231153105586.chn",
+      "summary": "CA vừa triệt phá đường dây tổ chức đánh bạc, đánh bạc trực tuyến quy mô liên tỉnh với tổng số tiền giao dịch mỗi tháng hơn 1.000 tỷ đồng.",
+      "source": "CafeF Tài chính - Ngân hàng",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T13:59:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ nổi bật tháng 12/2026",
+      "url": "https://cafef.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-noi-bat-thang-12-2026-188270101071813102.chn",
+      "summary": "Thủ tướng chỉ đạo tổ chức Tết Nguyên đán Đinh Mùi 2027 vui tươi, lành mạnh, an toàn, tiết kiệm; Chính phủ ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng... là những thông tin chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ nổi bật tháng 12/2026.",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T01:05:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Chính sách mới có hiệu lực từ tháng 1/2027",
+      "url": "https://cafef.vn/chinh-sach-moi-co-hieu-luc-tu-thang-1-2027-188270101071354196.chn",
+      "summary": "Từ ngày 1/1/2027, nhiều chính sách mới chính thức có hiệu lực như: Điều chỉnh mức lương tối thiểu vùng; ô tô không còn phải dán tem kiểm định trên kính trước; đơn giản hóa thủ tục hành chính trong lĩnh vực trợ giúp pháp lý...",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T01:05:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Cận cảnh tuyến cao tốc huyết mạch chỉ đạt 42% doanh thu",
+      "url": "https://cafef.vn/can-canh-tuyen-cao-toc-huyet-mach-chi-dat-42-doanh-thu-18826123116502233.chn",
+      "summary": "Là tuyến cao tốc huyết mạch, tuy nhiên doanh thu thực tế của dự án BOT cao tốc Bắc Giang - Lạng Sơn bình quân chỉ đạt khoảng 42% phương án tài chính. Cả tỉnh Lạng Sơn, Bộ Tài chính và Bộ Xây dựng đang bàn giải pháp tháo gỡ cho dự án.",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2027-01-01T00:20:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Tin cực vui: Chính thức từ hôm nay (1/1/2027), thành phố giàu nhất cả nước sẽ hỗ trợ lên đến 35 triệu đồng cho các hộ gia đình thuộc trường hợp sau",
+      "url": "https://cafef.vn/tin-cuc-vui-chinh-thuc-tu-hom-nay-1-1-2027-thanh-pho-giau-nhat-ca-nuoc-se-ho-tro-len-den-35-trieu-dong-cho-cac-ho-gia-dinh-thuoc-truong-hop-sau-188270101011504625.chn",
+      "summary": "Hội đồng nhân dân TPHCM đã ban hành Nghị quyết số 149/2026/NQ-HĐND ngày 8/12/2026 quy định chính sách hỗ trợ hộ gia đình lắp đặt điện mặt trời mái nhà tự sản xuất, tự tiêu thụ trên địa bàn Thành phố, giai đoạn 2027 - 2030. Nghị quyết này có hiệu lực thi hành kể từ ngày 1/1/2027.",
+      "source": "CafeF Vĩ mô - Đầu tư",
+      "category": "chung_khoan_vn",
+      "category_label": "📈 Tài chính / Chứng khoán VN",
+      "published": "2026-12-31T18:14:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2027-01-01T00:27:13",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T19:27:58",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T18:30:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T18:13:23",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T16:10:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "source": "TechCrunch",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T16:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "What to know before giving personal AI agents access to your data or money",
+      "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+      "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+      "source": "CNBC Tech",
+      "category": "cong_nghe",
+      "category_label": "💻 Công nghệ",
+      "published": "2026-12-31T17:00:01",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-27T22:15:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-27T19:32:22",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch AI",
+      "category": "ai",
+      "category_label": "🤖 AI",
+      "published": "2026-12-27T17:00:00",
+      "first_seen": "2027-01-01T08:23:02+07:00"
+    }
+  ],
   "sent_slots": {
-    "2026-12-28": [
-      "noon"
-    ],
     "2026-12-29": [
       "noon"
     ],
